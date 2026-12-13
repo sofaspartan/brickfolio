@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Canvas view of the LEGO set collection — pan and zoom every set" />
+  <title>Canvas — Brickfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=115" />
+  <link rel="icon" type="image/svg+xml" href="images/lego_piece.svg" />
+</head>
+<body class="shelf-body">
+  <main class="page page--shelf">
+
+    <header class="page-header">
+      <h1 class="page-title">
+        <a href="index.html" class="page-title__link">
+          <img class="page-title__logo" src="images/brickfolio_logo_main.svg?v=2" alt="Brickfolio" />
+        </a>
+      </h1>
+      <button type="button" class="page-nav-toggle" aria-expanded="false" aria-controls="pageNav" aria-label="Open menu">
+        <svg class="page-nav-toggle__icon page-nav-toggle__icon--open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <svg class="page-nav-toggle__icon page-nav-toggle__icon--close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+            <nav class="page-nav" id="pageNav" aria-label="Site">
+      <button type="button" class="page-nav__close" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+<div class="page-nav__links">
+          <a href="index.html" class="page-nav__link page-nav__link--home">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+              <span class="page-nav__label">Home</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Welcome and collection overview</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="library.html" class="page-nav__link page-nav__link--library">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>
+              <span class="page-nav__label">Library</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Browse full sets, loose pieces &amp; wishlist</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="shelf.html" class="page-nav__link page-nav__link--canvas page-nav__link--active">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><polyline points="15 19 12 22 9 19"/><polyline points="19 9 22 12 19 15"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></svg></span>
+              <span class="page-nav__label">Canvas</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Pan and zoom around every set</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="about.html" class="page-nav__link page-nav__link--about">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+              <span class="page-nav__label">About</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Who I am, favorite set &amp; build style</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="gallery.html" class="page-nav__link page-nav__link--gallery">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></span>
+              <span class="page-nav__label">Gallery</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Photos of builds and displays</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="stats.html" class="page-nav__link page-nav__link--stats">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M22 19H2"/></svg></span>
+              <span class="page-nav__label">Stats</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Collection charts, themes &amp; loose parts</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+          <a href="faq.html" class="page-nav__link page-nav__link--faq">
+            <span class="page-nav__header">
+              <span class="page-nav__icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+              <span class="page-nav__label">FAQ</span>
+            </span>
+            <hr class="page-nav__divider" aria-hidden="true" />
+            <span class="page-nav__row">
+              <span class="page-nav__desc">Common questions answered</span>
+              <span class="page-nav__btn">Visit <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </span>
+          </a>
+        </div>
+      <div class="page-nav__spotlight" id="pageNavSpotlight" hidden></div>
+        </nav>
+    </header>
+
+    <section class="hero hero--shelf hero--collapsible" id="shelfProfile" data-collapsed="true">
+      <button type="button" class="hero__toggle" id="shelfProfileToggle" aria-expanded="false" aria-controls="shelfProfileBody" title="Expand">
+        <svg class="hero__toggle-icon hero__toggle-icon--collapse" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+        <svg class="hero__toggle-icon hero__toggle-icon--expand" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        <span class="hero__toggle-label hero__toggle-label--collapse">Minimize</span>
+        <span class="hero__toggle-label hero__toggle-label--expand">Expand</span>
+      </button>
+<div class="hero__compact" id="shelfProfileCompact">
+        <div class="hero__compact-identity">
+          <div class="hero__compact-avatar">
+            <img src="set images/profile_image.jpg" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="avatarFallback" aria-hidden="true">🙂</span>
+          </div>
+          <span class="hero__compact-name">Ethan S.</span>
+          <span class="heroCard__tag hero__compact-tag">
+          Dedicated Builder
+          <span class="heroCard__tooltip" role="tooltip">
+            <strong class="heroCard__tooltip-title">LEGO Builder Scale</strong>
+            <div class="heroCard__tooltip-grid">
+              <span class="heroCard__tooltip-row"><strong>Beginner</strong><span class="heroCard__tooltip-desc">Built a few small sets, still side-eyeing the extra pieces pile.</span></span>
+              <span class="heroCard__tooltip-row"><strong>Casual Builder</strong><span class="heroCard__tooltip-desc">Enjoys building, owns multiple sets, follows instructions faithfully.</span></span>
+              <span class="heroCard__tooltip-row heroCard__tooltip-row--active"><strong>Dedicated Builder</strong><span class="heroCard__tooltip-desc">Regularly builds larger sets, appreciates design techniques, has opinions about stickers.</span></span>
+              <span class="heroCard__tooltip-row"><strong>Advanced Builder / AFOL</strong><span class="heroCard__tooltip-desc">Large collection, high piece count, display-worthy builds, curates sets intentionally.</span></span>
+              <span class="heroCard__tooltip-row"><strong>Pro Builder / MOC Master</strong><span class="heroCard__tooltip-desc">Designs original builds, buys parts by the pound, speaks fluent SNOT.</span></span>
+            </div>
+          </span>
+          </span>
+        </div>
+        <div class="hero__compact-stats" aria-label="Collection stats">
+          <span class="hero__compact-stat">
+            <img src="images/set.svg" alt="" />
+            <span class="hero__compact-stat-value" id="statSetsCompact">0</span>
+          </span>
+          <span class="hero__compact-stat-sep" aria-hidden="true">|</span>
+          <span class="hero__compact-stat">
+            <img src="images/lego_pieces.svg" alt="" />
+            <span class="hero__compact-stat-value" id="statPiecesCompact">0</span>
+          </span>
+          <span class="hero__compact-stat-sep" aria-hidden="true">|</span>
+          <span class="hero__compact-stat">
+            <img src="images/wishlist.svg" alt="" />
+            <span class="hero__compact-stat-value" id="statWishlistCompact">0</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="heroCards" id="shelfProfileBody">
+        <div class="heroCard heroCard--profile">
+          <h3 class="heroCard__profile-heading">Profile</h3>
+          <div class="heroCard__avatar">
+            <img src="set images/profile_image.jpg" alt="Avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="avatarFallback">🙂</div>
+          </div>
+          <span class="heroCard__name">Ethan S.</span>
+          <span class="heroCard__tag" tabindex="0">
+          Dedicated Builder
+            <span class="heroCard__tooltip" role="tooltip">
+              <strong class="heroCard__tooltip-title">LEGO Builder Scale</strong>
+              <div class="heroCard__tooltip-grid">
+                <span class="heroCard__tooltip-row"><strong>Beginner</strong><span class="heroCard__tooltip-desc">Built a few small sets, still side-eyeing the extra pieces pile.</span></span>
+                <span class="heroCard__tooltip-row"><strong>Casual Builder</strong><span class="heroCard__tooltip-desc">Enjoys building, owns multiple sets, follows instructions faithfully.</span></span>
+                <span class="heroCard__tooltip-row heroCard__tooltip-row--active"><strong>Dedicated Builder</strong><span class="heroCard__tooltip-desc">Regularly builds larger sets, appreciates design techniques, has opinions about stickers.</span></span>
+                <span class="heroCard__tooltip-row"><strong>Advanced Builder / AFOL</strong><span class="heroCard__tooltip-desc">Large collection, high piece count, display-worthy builds, curates sets intentionally.</span></span>
+                <span class="heroCard__tooltip-row"><strong>Pro Builder / MOC Master</strong><span class="heroCard__tooltip-desc">Designs original builds, buys parts by the pound, speaks fluent SNOT.</span></span>
+              </div>
+            </span>
+          </span>
+          <span class="heroCard__meta">
+            <span class="heroCard__meta-item">
+              <span class="heroCard__meta-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <span id="profileAge"></span>
+            </span>
+            <span class="heroCard__meta-sep">•</span>
+            <span class="heroCard__meta-item">
+              <span class="heroCard__meta-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Buffalo, NY</span>
+            </span>
+          </span>
+        </div>
+
+        <div class="heroCard heroCard--stats">
+          <h3 class="heroCard__stats-heading">My Statistics</h3>
+          <div class="heroCard__stats-row">
+            <div class="stat">
+              <span class="stat__icon" aria-hidden="true">
+                <img src="images/set.svg" alt="" />
+              </span>
+              <div class="stat__content">
+                <span class="stat__value" id="statSets">0</span>
+                <span class="stat__label">Full Sets</span>
+              </div>
+            </div>
+            <div class="stat">
+              <span class="stat__icon" aria-hidden="true">
+                <img src="images/lego_pieces.svg" alt="" />
+              </span>
+              <div class="stat__content">
+                <span class="stat__value" id="statPieces">0</span>
+                <span class="stat__label">Total Pieces</span>
+              </div>
+            </div>
+            <div class="stat">
+              <span class="stat__icon" aria-hidden="true">
+                <img src="images/wishlist.svg" alt="" />
+              </span>
+              <div class="stat__content">
+                <span class="stat__value" id="statWishlist">0</span>
+                <span class="stat__label">Wishlist</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="shelf-wrap">
+    <section class="shelf" id="shelfStage" aria-label="Collection canvas">
+      <div class="shelf__hint" id="shelfHint">
+        <span class="shelf__hint-icon" aria-hidden="true">
+          <!-- Lucide "Move" icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><polyline points="15 19 12 22 9 19"/><polyline points="19 9 22 12 19 15"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+        </span>
+        Drag to explore · Pinch or use the zoom slider
+      </div>
+      <div class="shelf__edges" id="shelfEdges" aria-hidden="true">
+        <span class="shelf__edge shelf__edge--top" title="Pan up">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+        </span>
+        <span class="shelf__edge shelf__edge--right" title="Pan right">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </span>
+        <span class="shelf__edge shelf__edge--bottom" title="Pan down">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </span>
+        <span class="shelf__edge shelf__edge--left" title="Pan left">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </span>
+      </div>
+      <div class="shelf__zoom" id="shelfZoom">
+        <button type="button" class="shelf__zoom-btn" id="shelfZoomOut" aria-label="Zoom out">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </button>
+        <label class="shelf__zoom-slider-wrap">
+          <span class="shelf__zoom-label">Zoom</span>
+          <input type="range" class="shelf__zoom-slider" id="shelfZoomSlider" min="0" max="100" value="50" step="1" aria-label="Zoom level" />
+        </label>
+        <button type="button" class="shelf__zoom-btn" id="shelfZoomIn" aria-label="Zoom in">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </button>
+      </div>
+      <button type="button" class="shelf__expand" id="shelfExpand" aria-label="Expand canvas to full screen" title="Full screen">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+      </button>
+      <button type="button" class="shelf__close" id="shelfClose" aria-label="Exit full screen" title="Exit full screen" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="shelf__viewport" id="shelfViewport">
+        <div class="shelf__grid" id="shelfGrid" aria-hidden="true"></div>
+        <div class="shelf__canvas" id="shelfCanvas" aria-busy="true">
+          <div class="shelf__loading" id="shelfLoading">
+            <span class="shelf__loading-icon" aria-hidden="true">⏳</span>
+            Loading canvas…
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <footer class="footer">
+      <div class="footer__graphic-wrap">
+        <img class="footer__graphic" src="images/400x400_lego_graphic.png" alt="" aria-hidden="true" />
+      </div>
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo-link">
+          <img class="footer__logo" src="images/brickfolio_logo_secondary.svg?v=2" alt="Brickfolio" />
+        </a>
+        <p class="footer__tagline">Built with love, brick by brick <span class="footer__heart" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span></p>
+      </div>
+      <div class="footer__legal">
+        <p class="footer__disclaimer">This site is not affiliated with or endorsed by the LEGO Group. LEGO® and related logos and branding are trademarks of the LEGO Group.</p>
+      </div>
+    </footer>
+  </main>
+
+  <div id="setModal" class="set-modal" role="dialog" aria-modal="true" aria-labelledby="setModalTitle" hidden>
+    <div class="set-modal__backdrop" data-close-modal></div>
+    <div class="set-modal__panel">
+      <button type="button" class="set-modal__close" data-close-modal aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="set-modal__card card card--set" id="setModalCard"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="data-loader.js?v=2"></script>
+  <script src="set-modal.js?v=27"></script>
+  <script src="profile-collapse.js?v=13"></script>
+  <script src="builder-tooltip.js?v=2"></script>
+  <script src="nav.js?v=17"></script>
+  <script src="shelf.js?v=15"></script>
+</body>
+</html>

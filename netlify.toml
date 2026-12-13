@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Same path the site uses locally with serve.py
+[[redirects]]
+  from = "/api/brickset/*"
+  to = "/.netlify/functions/brickset/:splat"
+  status = 200
+  force = true

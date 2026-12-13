@@ -1,0 +1,453 @@
+"Scan","Part","PartName","Color","Quantity"
+1,"3004","Brick 1 x 2","Whites",2
+1,"3004","Brick 1 x 2","Yellows",5
+1,"3001","Brick 2 x 4","Blacks",4
+1,"3001","Brick 2 x 4","Yellows",9
+1,"3001","Brick 2 x 4","Greens",4
+1,"3001","Brick 2 x 4","Purples",2
+1,"3001","Brick 2 x 4","Pinks",2
+1,"3001","Brick 2 x 4","Blues",3
+1,"3002","Brick 2 x 3","Yellows",4
+1,"3002","Brick 2 x 3","Browns",3
+1,"3003","Brick 2 x 2","Greens",2
+1,"3003","Brick 2 x 2","Browns",2
+1,"3003","Brick 2 x 2","Grays",2
+1,"3003","Brick 2 x 2","Pinks",1
+1,"3003","Brick 2 x 2","Whites",1
+1,"3003","Brick 2 x 2","Yellows",1
+1,"3004","Brick 1 x 2","Browns",11
+1,"3004","Brick 1 x 2","Blues",14
+1,"3004","Brick 1 x 2","Greens",9
+1,"3004","Brick 1 x 2","Oranges",2
+1,"3004","Brick 1 x 2","Grays",2
+1,"3004","Brick 1 x 2","Blacks",5
+1,"3004","Brick 1 x 2","Pinks",1
+1,"3005","Brick 1 x 1","Blues",2
+1,"3005","Brick 1 x 1","Browns",2
+1,"3007","Brick 2 x 8","Grays",2
+1,"3007","Brick 2 x 8","Yellows",4
+1,"3007","Brick 2 x 8","Browns",1
+1,"3009","Brick 1 x 6","Browns",5
+1,"3009","Brick 1 x 6","Blues",2
+1,"3009","Brick 1 x 6","Yellows",4
+1,"3009","Brick 1 x 6","Grays",1
+1,"3010","Brick 1 x 4","Pinks",1
+1,"3010","Brick 1 x 4","Blues",10
+1,"3010","Brick 1 x 4","Browns",5
+1,"3010","Brick 1 x 4","Blacks",3
+1,"3010","Brick 1 x 4","Greens",2
+1,"3004","Brick 1 x 2","Reds",1
+1,"3622","Brick 1 x 3","Browns",1
+1,"3622","Brick 1 x 3","Blacks",1
+1,"3001","Brick 2 x 4","Whites",1
+1,"6112","Brick 1 x 12","Grays",2
+1,"3010","Brick 1 x 4","Grays",1
+1,"3622","Brick 1 x 3","Grays",1
+1,"6111","Brick 1 x 10","Grays",3
+2,"3020","Plate 2 x 4","Yellows",6
+2,"3020","Plate 2 x 4","Whites",4
+2,"3020","Plate 2 x 4","Grays",6
+2,"3020","Plate 2 x 4","Greens",1
+2,"3021","Plate 2 x 3","Greens",1
+2,"3022","Plate 2 x 2","Reds",3
+2,"3022","Plate 2 x 2","Grays",5
+2,"3023","Plate 1 x 2","Yellows",8
+2,"3710","Plate 1 x 4","Blacks",8
+2,"3666","Plate 1 x 6","Grays",3
+2,"3710","Plate 1 x 4","Reds",4
+2,"3710","Plate 1 x 4","Grays",4
+2,"3710","Plate 1 x 4","Blues",5
+2,"3020","Plate 2 x 4","Blacks",1
+2,"3020","Plate 2 x 4","Browns",1
+2,"3020","Plate 2 x 4","Oranges",1
+2,"3021","Plate 2 x 3","Blacks",3
+2,"3021","Plate 2 x 3","Grays",2
+2,"3021","Plate 2 x 3","Yellows",4
+2,"3021","Plate 2 x 3","Reds",1
+2,"3022","Plate 2 x 2","Yellows",5
+2,"3022","Plate 2 x 2","Whites",2
+2,"3022","Plate 2 x 2","Browns",2
+2,"3022","Plate 2 x 2","Blues",1
+2,"3023","Plate 1 x 2","Blacks",9
+2,"3023","Plate 1 x 2","Whites",6
+2,"3023","Plate 1 x 2","Reds",4
+2,"3023","Plate 1 x 2","Browns",2
+2,"3023","Plate 1 x 2","Purples",2
+2,"3023","Plate 1 x 2","Grays",6
+2,"3023","Plate 1 x 2","Oranges",1
+2,"3034","Plate 2 x 8","Whites",3
+2,"3034","Plate 2 x 8","Greens",1
+2,"3460","Plate 1 x 8","Browns",1
+2,"3623","Plate 1 x 3","Whites",5
+2,"3623","Plate 1 x 3","Browns",4
+2,"3623","Plate 1 x 3","Reds",2
+2,"3623","Plate 1 x 3","Blacks",2
+2,"3666","Plate 1 x 6","Blacks",3
+2,"3666","Plate 1 x 6","Blues",4
+2,"3666","Plate 1 x 6","Whites",2
+2,"3666","Plate 1 x 6","Browns",2
+2,"3666","Plate 1 x 6","Yellows",2
+2,"3710","Plate 1 x 4","Yellows",7
+2,"3710","Plate 1 x 4","Browns",5
+2,"3795","Plate 2 x 6","Greens",1
+2,"3795","Plate 2 x 6","Whites",3
+2,"3795","Plate 2 x 6","Blues",2
+2,"3795","Plate 2 x 6","Yellows",4
+2,"3795","Plate 2 x 6","Blacks",3
+2,"4477","Plate 1 x 10","Whites",8
+2,"3460","Plate 1 x 8","Blacks",1
+2,"60474","Plate Round 4 x 4 with Pin Hole","Yellows",4
+2,"60479","Plate 1 x 12","Blacks",1
+2,"60479","Plate 1 x 12","Whites",1
+2,"6111","Brick 1 x 10","Whites",1
+2,"91988","Plate 2 x 14","Grays",2
+3,"3027","Plate 6 x 16","Blacks",1
+3,"3028","Plate 6 x 12","Whites",1
+3,"3031","Plate 4 x 4","Blues",2
+3,"3031","Plate 4 x 4","Greens",2
+3,"3031","Plate 4 x 4","Grays",1
+3,"3031","Plate 4 x 4","Whites",1
+3,"3031","Plate 4 x 4","Blacks",2
+3,"3031","Plate 4 x 4","Yellows",1
+3,"3032","Plate 4 x 6","Blacks",1
+3,"3032","Plate 4 x 6","Grays",2
+3,"3032","Plate 4 x 6","Blues",1
+3,"3032","Plate 4 x 6","Yellows",1
+3,"3032","Plate 4 x 6","Browns",1
+3,"3035","Plate 4 x 8","Yellows",1
+3,"3036","Plate 6 x 8","Grays",2
+3,"3865","Baseplate 8 x 16","Greens",2
+3,"3958","Plate 6 x 6","Blues",1
+4,"11153","Slope Curved 4 x 1 No Studs [Stud Holder with Symmetric Ridges]","Yellows",1
+4,"11153","Slope Curved 4 x 1 No Studs [Stud Holder with Symmetric Ridges]","Purples",3
+4,"11477","Slope Curved 2 x 1 No Studs [1/2 Bow]","Reds",2
+4,"11477","Slope Curved 2 x 1 No Studs [1/2 Bow]","Browns",1
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Yellows",3
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Purples",4
+4,"15068","Slope Curved 2 x 2 x 2/3","Reds",2
+4,"15068","Slope Curved 2 x 2 x 2/3","Grays",1
+4,"15068","Slope Curved 2 x 2 x 2/3","Browns",1
+4,"3039","Slope 45° 2 x 2","Whites",4
+4,"24309","Slope Curved 3 x 2 No Studs","Yellows",1
+4,"50950","Slope Curved 3 x 1 No Studs","Grays",3
+4,"50950","Slope Curved 3 x 1 No Studs","Whites",4
+4,"3037","Slope 45° 2 x 4","Yellows",2
+4,"3037","Slope 45° 2 x 4","Reds",4
+4,"3037","Slope 45° 2 x 4","Browns",1
+4,"3039","Slope 45° 2 x 2","Browns",1
+4,"3039","Slope 45° 2 x 2","Blacks",1
+4,"3039","Slope 45° 2 x 2","Blues",2
+4,"3039","Slope 45° 2 x 2","Oranges",1
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Blacks",7
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Pinks",4
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Browns",4
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Blues",2
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Greens",5
+4,"3040b","Slope 45° 2 x 1 with Bottom Pin","Oranges",2
+4,"3041","Slope 45° 2 x 4 Double","Reds",1
+4,"60481","Slope 65° 2 x 1 x 2","Blacks",3
+4,"32803","Slope Curved 2 x 2 x 2/3 Inverted","Grays",1
+4,"3299","Slope 33° 2 x 4 Double","Reds",1
+4,"85984","Slope 30° 1 x 2 x 2/3","Whites",1
+4,"3660","Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]","Reds",1
+4,"3660","Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]","Grays",2
+4,"3660","Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]","Greens",2
+4,"3660","Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]","Blues",2
+4,"3665","Slope Inverted 45° 2 x 1","Blacks",2
+4,"3665","Slope Inverted 45° 2 x 1","Grays",2
+4,"3665","Slope Inverted 45° 2 x 1","Whites",5
+4,"3665","Slope Inverted 45° 2 x 1","Blues",2
+4,"3675","Slope 33° 3 x 3 Double Convex","Yellows",2
+4,"3039","Slope 45° 2 x 2","Grays",3
+4,"4460b","Slope 75° 2 x 1 x 3 with Hollow Stud","Grays",2
+4,"3747b","Slope Inverted 33° 3 x 2 [Connections between Studs]","Whites",4
+4,"3747b","Slope Inverted 33° 3 x 2 [Connections between Studs]","Oranges",1
+4,"42023","Brick Curved 6 x 1 Inverted","Grays",1
+4,"42023","Brick Curved 6 x 1 Inverted","Whites",3
+4,"4286","Slope 33° 3 x 1","Reds",1
+4,"4286","Slope 33° 3 x 1","Greens",2
+4,"15207","Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]","Yellows",1
+4,"15207","Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]","Blacks",1
+4,"44126","Brick Curved 6 x 2","Yellows",3
+4,"4865b","Panel 1 x 2 x 1 [Rounded Corners]","Blacks",1
+4,"50950","Slope Curved 3 x 1 No Studs","Yellows",1
+4,"50950","Slope Curved 3 x 1 No Studs","Browns",1
+4,"60481","Slope 65° 2 x 1 x 2","Browns",1
+4,"6215","Brick Curved 2 x 3 with Curved Top","Grays",1
+4,"6215","Brick Curved 2 x 3 with Curved Top","Reds",1
+4,"6231","Panel 1 x 1 x 1 Corner","Yellows",1
+4,"88930","Slope Brick Curved 2 x 4 x 2/3 No Studs, with Bottom Tubes","Blues",2
+4,"15672","Slope 45° 2 x 1 with 2/3 Cutout [New Version]","Browns",1
+4,"93273","Slope Curved 4 x 1 Double with No Studs","Blues",2
+4,"93273","Slope Curved 4 x 1 Double with No Studs","Reds",4
+5,"11153","Slope Curved 4 x 1 No Studs [Stud Holder with Symmetric Ridges]","Yellows",1
+5,"11215","Bracket 5 x 2 x 1 1/3 with Holes, Pin Bottom","Grays",1
+5,"14719","Tile 2 x 2 Corner","Reds",1
+5,"15070","Plate Special 1 x 1 with Vertical Tooth","Blacks",1
+5,"15397","Plate 3 x 3 Cross","Whites",1
+5,"3668","Brick Special 2 x 6 x 1 1/3 with Axle Holes and 2 x 4 Recessed, Ridges at Underside","Blacks",2
+5,"2357","Brick 2 x 2 Corner","Yellows",1
+5,"2420","Plate 2 x 2 Corner","Blacks",1
+5,"2420","Plate 2 x 2 Corner","Grays",2
+5,"2420","Plate 2 x 2 Corner","Yellows",1
+5,"60032","Window 1 x 2 x 2 Plane, Hollow Studs, Single Hole Top and Bottom for Glass","Blacks",1
+5,"23969","Panel 1 x 2 x 1 with Rounded Corners and 2 Sides","Blues",1
+5,"50373","Wedge 3 x 4 [Stud Notches]","Yellows",1
+5,"24299","Wedge Plate 2 x 2 Left","Reds",2
+5,"26601","Wedge Plate 2 x 2 Cut Corner","Browns",2
+5,"75937","Plate Special 2 x 2 with Bar Frame Octagonal, Reinforced, Completely Round Studs","Whites",1
+5,"30136","Brick Special 1 x 2 Palisade [aka Log]","Grays",3
+5,"30136","Brick Special 1 x 2 Palisade [aka Log]","Blacks",1
+5,"3045","Slope 45° 2 x 2 Double Convex","Yellows",1
+5,"30586","Plate Special 2 x 8 with Door Rail","Grays",2
+5,"3185","Fence Lattice 1 x 4 x 2","Blacks",1
+5,"3639","Hinge Plate 2 x 4 with Articulated Joint - Male","Blacks",1
+5,"3640","Hinge Plate 2 x 4 with Articulated Joint - Female","Blacks",1
+5,"3659","Brick Arch 1 x 4","Grays",1
+5,"3680","Turntable 2 x 2 Plate, Base","Reds",1
+5,"3814","Torso [Plain]","Oranges",1
+5,"3818","Arm, Right","Oranges",1
+5,"3822","Door 1 x 3 x 1 Left","Browns",1
+5,"3822","Door 1 x 3 x 1 Left","Grays",1
+5,"41769","Wedge Plate 4 x 2 Right","Reds",2
+5,"41770","Wedge Plate 4 x 2 Left","Reds",2
+5,"41769","Wedge Plate 4 x 2 Right","Yellows",1
+5,"41770","Wedge Plate 4 x 2 Left","Yellows",3
+5,"47457","Brick Curved 2 x 2 x 2/3 Two Studs and Curved Slope End","Grays",1
+5,"42511","Sports Skateboard with Trolley Wheel Holders","Purples",1
+5,"15207","Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]","Yellows",1
+5,"47397","Wedge Plate 12 x 3 Left","Whites",1
+5,"47457","Brick Curved 2 x 2 x 2/3 Two Studs and Curved Slope End","Blacks",1
+5,"51739","Wedge Plate 2 x 4","Yellows",1
+5,"54384","Wedge Plate 6 x 3 Left","Whites",2
+5,"54383","Wedge Plate 6 x 3 Right","Whites",1
+5,"54384","Wedge Plate 6 x 3 Left","Yellows",1
+5,"604552","Tool Wrench / Spanner, Box [3-Rib Handle]","Blacks",1
+5,"76766","Bracket 5 x 2 x 2 1/3 with Holes, Inside Stud Holder","Grays",1
+5,"6091","Brick Curved 1 x 2 x 1 1/3 with Curved Top","Pinks",4
+5,"6091","Brick Curved 1 x 2 x 1 1/3 with Curved Top","Reds",1
+5,"6091","Brick Curved 1 x 2 x 1 1/3 with Curved Top","Blues",1
+5,"3668","Brick Special 2 x 6 x 1 1/3 with Axle Holes and 2 x 4 Recessed, Ridges at Underside","Grays",1
+5,"85080","Brick Round Corner 2 x 2 Macaroni with Stud Notch and Reinforced Underside [New Style]","Yellows",8
+5,"87544","Panel 1 x 2 x 3 [Side Supports / Hollow Studs]","Grays",2
+5,"Unknown","","Blacks",1
+5,"15672","Slope 45° 2 x 1 with 2/3 Cutout [New Version]","Reds",1
+5,"98263","Plate Special 1 x 4 with Coupling Link Double","Grays",1
+6,"10247","Plate Special 2 x 2 with 1 Pin Hole [Complete Underside Rib]","Grays",2
+6,"Unknown","","Grays",1
+6,"24316","Technic Axle 3 with Stop","Browns",5
+6,"15712","Tile Special 1 x 1 with Clip with Rounded Edges","Grays",1
+6,"26047","Plate Special 1 x 1 Rounded with Handle","Grays",1
+6,"2780","Technic Pin with Friction Ridges Lengthwise and Center Slots","Grays",1
+6,"2780","Technic Pin with Friction Ridges Lengthwise and Center Slots","Blacks",4
+6,"2817","Plate Special 2 x 2 with 2 Pin Holes","Grays",1
+6,"Unknown","","Yellows",1
+6,"30236","Brick Special 1 x 2 with Handle","Blacks",1
+6,"3184","Plate Special 1 x 4 with Towball","Blacks",1
+6,"32000","Technic Brick 1 x 2 [2 Pin Holes]","Yellows",2
+6,"32039","Technic Axle Connector with Axle Hole","Yellows",1
+6,"32054","Technic Pin Long with Friction Ridges Lengthwise and Stop Bush [3 Lateral Holes, Big Pin Hole]","Grays",2
+6,"32531","Technic Brick 4 x 6 with 2 x 4 Opening","Grays",2
+6,"3700","Technic Brick 1 x 2 [1 Pin Hole]","Yellows",5
+6,"32062","Technic Axle 2 Notched","Reds",3
+6,"3705","Technic Axle 4","Blacks",1
+6,"3822","Door 1 x 3 x 1 Left","Whites",1
+6,"3894","Technic Brick 1 x 6 [5 Pin Holes]","Yellows",2
+6,"4095","Bar 6.6L with Stop Ring [Umbrella Stand]","Blacks",1
+6,"41677","Technic Beam 1 x 2 Thin","Grays",2
+6,"4274","Technic Pin 1/2","Blues",1
+6,"43093","Technic Axle Pin with Friction Ridges Lengthwise","Browns",3
+6,"43093","Technic Axle Pin with Friction Ridges Lengthwise","Blues",2
+6,"44567a","Hinge Plate 1 x 2 Locking with 1 Finger on Side, with Groove","Browns",1
+6,"4519","Technic Axle 3","Grays",1
+6,"4624","Wheel 8 x 6","Grays",1
+6,"48336","Plate Special 1 x 2 [Side Handle Closed Ends]","Blacks",1
+6,"48336","Plate Special 1 x 2 [Side Handle Closed Ends]","Whites",1
+6,"48729b","Bar 1L with Clip [Cut Edges and One Side Hole] [Gap in Clip]","Grays",1
+6,"57796","Launcher, Technic Competition Cannon Flat Bottom [Complete Assembly]","Blacks",1
+6,"59426","Technic Axle 5.5 with Stop [Rounded Short End]","Blacks",1
+6,"60470b","Plate Special 1 x 2 with Clips Horizontal [Open O Clips]","Blacks",1
+6,"60470b","Plate Special 1 x 2 with Clips Horizontal [Open O Clips]","Grays",3
+6,"60478","Plate Special 1 x 2 with Handle on End [Closed Ends]","Yellows",2
+6,"60897","Plate Special 1 x 1 with Clip Vertical [Thick Open O Clip]","Blacks",3
+6,"6111","Brick 1 x 10","Blacks",1
+6,"61252","Plate Special 1 x 1 with Clip Horizontal [Thick Open O Clip]","Yellows",3
+6,"61252","Plate Special 1 x 1 with Clip Horizontal [Thick Open O Clip]","Blacks",1
+6,"6222","Brick Round 4 x 4 with 4 Side Pin Holes and Center Axle Hole","Grays",3
+6,"62462","Technic Pin Connector Round [Slotted]","Whites",1
+6,"63868","Plate Special 1 x 2 with Clip Horizontal on End","Yellows",4
+6,"63868","Plate Special 1 x 2 with Clip Horizontal on End","Grays",1
+6,"63868","Plate Special 1 x 2 with Clip Horizontal on End","Blacks",1
+6,"64644","Equipment Telescope / Torch / Spyglass, Support Round 1 x 1 x 1 2/3","Blacks",1
+6,"6558","Technic Pin Long with Friction Ridges Lengthwise, 2 Center Slots","Blues",4
+6,"87994","Bar 3L","Blacks",1
+6,"3895","Technic Brick 1 x 12 [11 Pin Holes]","Blacks",1
+6,"98263","Plate Special 1 x 4 with Coupling Link Double","Grays",1
+7,"11208","Wheel 14mm D. x 9.9mm with Centre Groove, Fake Bolts and 6 Spokes","Grays",4
+7,"13971","Wheel 18 x 8 with Fake Bolts and Deep Spokes with Inner Ring","Grays",4
+7,"14718","Panel 1 x 4 x 2 with Side Supports - Hollow Studs","Grays",1
+7,"14718","Panel 1 x 4 x 2 with Side Supports - Hollow Studs","Whites",1
+7,"18976","Wheel 18 x 12 with Axle Hole and Stud","Grays",1
+7,"18977","Tyre 24 x 12 Low Profile","Blacks",3
+7,"56897","Tyre 30 x 10.5 Offset Tread [Centre Band]","Blacks",1
+7,"60032","Window 1 x 2 x 2 Plane, Hollow Studs, Single Hole Top and Bottom for Glass","Blacks",8
+7,"60032","Window 1 x 2 x 2 Plane, Hollow Studs, Single Hole Top and Bottom for Glass","Yellows",1
+7,"23969","Panel 1 x 2 x 1 with Rounded Corners and 2 Sides","Blues",1
+7,"2479","Propeller 4 Blade 5 Diameter with Rounded Ends, Open Hub","Blacks",1
+7,"Unknown","","Grays",1
+7,"28326","Wheel Arch, Mudguard 3 x 4 with 2 x 2 Plate","Grays",4
+7,"2926","Plate Special 1 x 4 with Wheels Holder","Blacks",2
+7,"298c01","Lever Small Base with Yellow Lever","Whites",1
+7,"298c01","Lever Small Base with Yellow Lever","Blues",1
+7,"30000","Brick Special 2 x 2 with 2 Pins and Axle Hole","Grays",2
+7,"89201","Tyre 24 x 14 Shallow Tread (Tread Small Hub), Band Around Center of Tread","Blacks",2
+7,"61254","Tyre Offset Tread with Center Band 23 x 7","Blacks",7
+7,"87414","Tyre 15 x 6 Offset Tread Small with Band around Center","Blacks",2
+7,"3829c04","Steering Stand 1 x 2 with White Steering Wheel","Grays",1
+7,"87414","Tyre 15 x 6 Offset Tread Small with Band around Center","Grays",1
+7,"3829c04","Steering Stand 1 x 2 with White Steering Wheel","Yellows",1
+7,"3829c04","Steering Stand 1 x 2 with White Steering Wheel","Reds",1
+7,"58181","Slope 33° 3 x 6 No Inner Walls","Grays",1
+7,"60806","Window 4 x 4 x 3 Roof with Bottom Panel","Whites",1
+7,"4488","Plate Special 2 x 2 with Wheel Holder","Blacks",4
+7,"4600","Plate Special 2 x 2 with Wheel Holders","Blacks",1
+7,"4624","Wheel 8 x 6","Grays",1
+7,"4624","Wheel 8 x 6","Blacks",1
+7,"6232","Brick Special 2 x 2 with Pin and Axle Hole","Yellows",2
+7,"72475","Windscreen 3 x 4 x 4 Inverted, Rounded Top Inside Edges, Cut-Out Bottom Inside Edges","Blacks",1
+7,"50745","Wheel Arch, Mudguard 4 x 2 1/2 x 2 with 2 x 2 Plate","Blues",3
+7,"50951","Tyre 14 x 6 Solid Smooth","Blacks",1
+7,"55981","Wheel 18 x 14 with Pin Hole, Fake Bolts and Shallow Spokes","Grays",6
+7,"56145","Wheel 30.4 x 20 without Pinholes, with Reinforced Rim","Grays",1
+7,"59349","Panel 1 x 6 x 5","Grays",4
+7,"6014b","Wheel 11 x 12 with Hole Notched for Wheels Holder Pin","Grays",1
+7,"60603","Glass for Window 1 x 4 x 3 [Opening]","Grays",1
+7,"60603","Glass for Window 1 x 4 x 3 [Opening]","Whites",1
+7,"6249","Brick Special 2 x 4 with Pins","Blacks",1
+7,"6259","Cylinder Half 2 x 4 x 4","Yellows",8
+7,"87544","Panel 1 x 2 x 3 [Side Supports / Hollow Studs]","Blacks",1
+7,"87552","Panel 1 x 2 x 2 [Side Supports / Hollow Studs]","Whites",2
+7,"87697","Tyre 21 x 12 with Offset Tread Small Wide and Center Band","Blacks",1
+7,"87752","Windscreen 6 x 4 x 2 1/3 Bubble Canopy with Handle","Whites",1
+7,"92402","Tyre 30.4 x 14 Offset Tread [Centre Band]","Blacks",6
+7,"98282","Wheel Arch, Mudguard 4 x 2 1/2 x 1","Grays",1
+8,"28802","Bracket 1 x 2 - 1 x 4 [Rounded Corners at Bottom, Square Corners at Top]","Grays",1
+8,"28802","Bracket 1 x 2 - 1 x 4 [Rounded Corners at Bottom, Square Corners at Top]","Yellows",1
+8,"10247","Plate Special 2 x 2 with 1 Pin Hole [Complete Underside Rib]","Blacks",1
+8,"10247","Plate Special 2 x 2 with 1 Pin Hole [Complete Underside Rib]","Grays",1
+8,"15573","Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)","Whites",1
+8,"15573","Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)","Browns",7
+8,"22885","Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side","Whites",2
+8,"30414","Brick Special 1 x 4 with 4 Studs on One Side","Blacks",2
+8,"30414","Brick Special 1 x 4 with 4 Studs on One Side","Yellows",3
+8,"Unknown","","Whites",1
+8,"3700","Technic Brick 1 x 2 [1 Pin Hole]","Blacks",1
+8,"4070","Brick Special 1 x 1 with Headlight","Greens",2
+8,"4070","Brick Special 1 x 1 with Headlight","Yellows",1
+8,"4070","Brick Special 1 x 1 with Headlight","Grays",1
+8,"41740","Plate Special 1 x 4 with 2 Studs with Groove [New Underside]","Browns",2
+8,"44728","Bracket 1 x 2 - 2 x 2","Browns",10
+8,"44728","Bracket 1 x 2 - 2 x 2","Blacks",5
+8,"44728","Bracket 1 x 2 - 2 x 2","Oranges",1
+8,"47905","Brick Special 1 x 1 with Studs on 2 Sides","Blues",5
+8,"47905","Brick Special 1 x 1 with Studs on 2 Sides","Browns",1
+8,"52107","Brick Special 1 x 2 with Studs on 2 Sides","Whites",2
+8,"52107","Brick Special 1 x 2 with Studs on 2 Sides","Greens",1
+8,"52107","Brick Special 1 x 2 with Studs on 2 Sides","Reds",1
+8,"87580","Plate Special 2 x 2 with Groove and Center Stud (Jumper)","Greens",1
+8,"87580","Plate Special 2 x 2 with Groove and Center Stud (Jumper)","Blues",1
+8,"93274","Bracket 1 x 2 - 2 x 4","Blacks",1
+8,"99780","Bracket 1 x 2 - 1 x 2 Inverted","Reds",4
+9,"2431","Tile 1 x 4 with Groove","Blues",3
+9,"2431","Tile 1 x 4 with Groove","Grays",1
+9,"87079","Tile 2 x 4 with Groove","Grays",2
+9,"87079","Tile 2 x 4 with Groove","Blues",1
+9,"3068b","Tile 2 x 2 with Groove","Yellows",5
+9,"3068b","Tile 2 x 2 with Groove","Browns",1
+9,"3069b","Tile 1 x 2 with Groove","Yellows",6
+9,"3069b","Tile 1 x 2 with Groove","Whites",4
+9,"3069b","Tile 1 x 2 with Groove","Blacks",2
+9,"3679","Turntable 2 x 2 Plate - Top","Grays",1
+9,"3941","Brick Round 2 x 2 with Axle Hole","Browns",3
+9,"3941","Brick Round 2 x 2 with Axle Hole","Yellows",4
+9,"3941","Brick Round 2 x 2 with Axle Hole","Reds",2
+9,"3941","Brick Round 2 x 2 with Axle Hole","Greens",1
+9,"3941","Brick Round 2 x 2 with Axle Hole","Purples",2
+9,"3941","Brick Round 2 x 2 with Axle Hole","Blacks",1
+9,"3941","Brick Round 2 x 2 with Axle Hole","Grays",1
+9,"4032a","Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)","Yellows",1
+9,"4032a","Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)","Grays",1
+9,"4032a","Plate Round 2 x 2 with Axle Hole Type 1 (+ Opening)","Blacks",1
+9,"4162","Tile 1 x 8 with Groove","Blues",1
+9,"4162","Tile 1 x 8 with Groove","Reds",2
+9,"63864","Tile 1 x 3","Yellows",1
+9,"6636","Tile 1 x 6 with Groove","Whites",8
+9,"6636","Tile 1 x 6 with Groove","Yellows",3
+9,"6636","Tile 1 x 6 with Groove","Grays",5
+9,"3069b","Tile 1 x 2 with Groove","Grays",1
+9,"87079","Tile 2 x 4 with Groove","Whites",4
+9,"87079","Tile 2 x 4 with Groove","Reds",1
+9,"87079","Tile 2 x 4 with Groove","Blacks",1
+9,"98100","Brick Round 2 x 2 Truncated Cone","Blacks",1
+10,"14769","Tile Round 2 x 2 with Bottom Stud Holder","Grays",1
+10,"14769","Tile Round 2 x 2 with Bottom Stud Holder","Blacks",1
+10,"15070","Plate Special 1 x 1 with Vertical Tooth","Blacks",1
+10,"15470","Plate Round 1 x 1 Swirled Top","Whites",1
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Whites",11
+10,"18654","Technic Pin Connector Round 1L [Beam]","Grays",1
+10,"2412b","Tile Special 1 x 2 Grille with Bottom Groove","Reds",2
+10,"2412b","Tile Special 1 x 2 Grille with Bottom Groove","Grays",10
+10,"2412b","Tile Special 1 x 2 Grille with Bottom Groove","Whites",4
+10,"2412b","Tile Special 1 x 2 Grille with Bottom Groove","Blacks",3
+10,"25269","Tile Round 1 x 1 Quarter","Browns",1
+10,"25269","Tile Round 1 x 1 Quarter","Reds",1
+10,"25269","Tile Round 1 x 1 Quarter","Yellows",1
+10,"3062b","Brick Round 1 x 1 Open Stud","Blacks",2
+10,"3005","Brick 1 x 1","Blacks",2
+10,"6141","Plate Round 1 x 1 with Solid Stud","Whites",11
+10,"3024","Plate 1 x 1","Browns",2
+10,"3024","Plate 1 x 1","Whites",7
+10,"3024","Plate 1 x 1","Yellows",3
+10,"3024","Plate 1 x 1","Reds",1
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Greens",2
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Yellows",8
+10,"3062b","Brick Round 1 x 1 Open Stud","Grays",1
+10,"3070b","Tile 1 x 1 with Groove","Reds",3
+10,"3070b","Tile 1 x 1 with Groove","Whites",1
+10,"3070b","Tile 1 x 1 with Groove","Browns",4
+10,"3070b","Tile 1 x 1 with Groove","Oranges",2
+10,"6141","Plate Round 1 x 1 with Solid Stud","Grays",9
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Reds",2
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Oranges",2
+10,"3070b","Tile 1 x 1 with Groove","Pinks",2
+10,"4175","Plate Special 1 x 2 with Ladder","Yellows",2
+10,"59900","Cone 1 x 1 [Top Groove]","Pinks",1
+10,"59900","Cone 1 x 1 [Top Groove]","Grays",2
+10,"4740","Dish 2 x 2 Inverted [Radar]","Yellows",3
+10,"4740","Dish 2 x 2 Inverted [Radar]","Pinks",1
+10,"6141","Plate Round 1 x 1 with Solid Stud","Reds",3
+10,"6141","Plate Round 1 x 1 with Solid Stud","Pinks",1
+10,"6141","Plate Round 1 x 1 with Solid Stud","Greens",1
+10,"3062b","Brick Round 1 x 1 Open Stud","Reds",2
+10,"49668","Plate Special 1 x 1 with Tooth","Whites",2
+10,"6141","Plate Round 1 x 1 with Solid Stud","Blacks",2
+10,"53451","Animal Body Part, Barb / Claw / Tooth / Talon / Horn, Small","Whites",1
+10,"53451","Animal Body Part, Barb / Claw / Tooth / Talon / Horn, Small","Blacks",1
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Browns",1
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Grays",3
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Blues",3
+10,"54200","Slope 30° 1 x 1 x 2/3 (Cheese Slope)","Blacks",2
+10,"58176","Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye","Oranges",2
+10,"58176","Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye","Browns",1
+10,"61409","Slope 18° 2 x 1 x 2/3 with 4 Slots / Grate","Blacks",3
+10,"61409","Slope 18° 2 x 1 x 2/3 with 4 Slots / Grate","Reds",2
+10,"61409","Slope 18° 2 x 1 x 2/3 with 4 Slots / Grate","Yellows",4
+10,"61409","Slope 18° 2 x 1 x 2/3 with 4 Slots / Grate","Grays",3
+10,"6141","Plate Round 1 x 1 with Solid Stud","Yellows",2
+10,"6141","Plate Round 1 x 1 with Solid Stud","Browns",2
+10,"6141","Plate Round 1 x 1 with Solid Stud","Blues",2
+10,"6231","Panel 1 x 1 x 1 Corner","Yellows",2
+10,"78329","Plate 1 x 5","Blacks",1
+10,"87747","Animal Body Part, Barb / Claw / Tooth / Talon / Horn, Medium","Blacks",1
+10,"87747","Animal Body Part, Barb / Claw / Tooth / Talon / Horn, Medium","Whites",1
+10,"98138","Tile Round 1 x 1","Whites",6
