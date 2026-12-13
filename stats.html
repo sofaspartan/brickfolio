@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="styles.css?v=115" />
-  <link rel="stylesheet" href="stats.css?v=31" />
+  <link rel="stylesheet" href="stats.css?v=33" />
   <link rel="icon" type="image/svg+xml" href="images/lego_piece_white.svg" />
 </head>
 <body>
@@ -332,8 +332,11 @@
             <button type="button" data-parts-view="loose" aria-pressed="false">Loose pieces</button>
           </div>
         </div>
-        <div id="statsInventoryCoverage"></div>
         <div class="stats-grid">
+          <article class="stats-card stats-card--wide">
+            <h3>Inventory coverage</h3>
+            <div id="statsInventoryCoverage"></div>
+          </article>
           <article class="stats-card stats-card--wide">
             <h3>Part insights</h3>
             <div id="statsPartInsights"></div>
