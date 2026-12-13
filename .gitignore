@@ -1,0 +1,4 @@
+# Local config with API keys (copy from config.example.js)
+config.js
+.DS_Store
+data/.cache/
