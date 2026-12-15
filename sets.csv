@@ -8854,7 +8854,7 @@ set_num,name,year,theme_id,num_parts,img_url
 42241-1,Green Bugatti Chiron Pur Sport Hypercar,2026,1,773,https://cdn.rebrickable.com/media/sets/42241-1.jpg
 42242-1,Mercedes-Benz Unimog U 5023 with Crane,2026,1,1189,https://cdn.rebrickable.com/media/sets/42242-1.jpg
 42243-0,Mighty Machines Series 2 - Random Box,2027,1,0,https://cdn.rebrickable.com/media/sets/42243-0.jpg
-42243-10,Mighty Machines Series 1 - Sealed Box,2027,1,0,https://cdn.rebrickable.com/media/sets/42243-10.jpg
+42243-10,Mighty Machines Series 2 - Sealed Box,2027,1,0,https://cdn.rebrickable.com/media/sets/42243-10.jpg
 42244-1,Dune Buggy,2027,1,0,https://cdn.rebrickable.com/media/sets/42244-1.jpg
 4224458-1,Pirate Key Chain,2003,503,0,https://cdn.rebrickable.com/media/sets/4224458-1.jpg
 4224461-1,Racer Key Chain,2003,503,0,https://cdn.rebrickable.com/media/sets/4224461-1.jpg
@@ -11043,7 +11043,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5005228-1,Harley Quinn Alarm Clock,2017,732,0,https://cdn.rebrickable.com/media/sets/5005228-1.jpg
 5005229-1,The Joker Alarm Clock,2017,732,0,https://cdn.rebrickable.com/media/sets/5005229-1.jpg
 5005230-1,Zane's Kendo Training Pod,2018,435,28,https://cdn.rebrickable.com/media/sets/5005230-1.jpg
-5005231-1,Training Kit,2018,435,22,https://cdn.rebrickable.com/media/sets/5005231-1.jpg
+5005231-1,Training Kit,2018,435,25,https://cdn.rebrickable.com/media/sets/5005231-1.jpg
 5005233-1,Hamleys Royal Guard,2017,535,5,https://cdn.rebrickable.com/media/sets/5005233-1.jpg
 5005236-1,Friends Clubhouse,2018,494,29,https://cdn.rebrickable.com/media/sets/5005236-1.jpg
 5005237-1,Friendship Rings,2018,494,31,https://cdn.rebrickable.com/media/sets/5005237-1.jpg
@@ -12416,7 +12416,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5010260-1,Nike x LEGO Collection Shoebox Bag,2026,777,0,https://cdn.rebrickable.com/media/sets/5010260-1.jpg
 5010261-1,Nike x LEGO Collection Waistpack,2026,777,0,https://cdn.rebrickable.com/media/sets/5010261-1.jpg
 5010262-1,Nike x LEGO Collection Soccer Ball,2026,501,0,https://cdn.rebrickable.com/media/sets/5010262-1.jpg
-5010305-1,The Mandalorian and Grogu,2026,158,140,https://cdn.rebrickable.com/media/sets/5010305-1.jpg
+5010305-1,The Mandalorian and Grogu,2026,158,144,https://cdn.rebrickable.com/media/sets/5010305-1.jpg
 5010310-1,Creativity Clog - Black,2026,799,0,https://cdn.rebrickable.com/media/sets/5010310-1.jpg
 5010311-1,Creativity Clog - White,2026,799,0,https://cdn.rebrickable.com/media/sets/5010311-1.jpg
 5010312-1,Midnight Garden Creativity Clog,2026,799,0,https://cdn.rebrickable.com/media/sets/5010312-1.jpg
@@ -15691,7 +15691,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6392-1,Airport,1985,67,538,https://cdn.rebrickable.com/media/sets/6392-1.jpg
 6392262-1,Christmas 4-in-1 Builds,2021,227,60,https://cdn.rebrickable.com/media/sets/6392262-1.jpg
 6393-1,Big Rig Truck Stop,1987,67,635,https://cdn.rebrickable.com/media/sets/6393-1.jpg
-6394-1,Metro Park & Service Tower,1988,67,631,https://cdn.rebrickable.com/media/sets/6394-1.jpg
+6394-1,Metro Park & Service Tower,1988,67,627,https://cdn.rebrickable.com/media/sets/6394-1.jpg
 6394783-1,Lunar New Year 4-in-1 Builds,2022,686,60,https://cdn.rebrickable.com/media/sets/6394783-1.jpg
 6394850-1,Hangzhou Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394850-1.jpg
 6394851-1,Disneytown Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394851-1.jpg
@@ -18622,7 +18622,20 @@ set_num,name,year,theme_id,num_parts,img_url
 71053-8,Pinocchio,2026,798,5,https://cdn.rebrickable.com/media/sets/71053-8.jpg
 71053-9,Big Bad Wolf,2026,798,5,https://cdn.rebrickable.com/media/sets/71053-9.jpg
 71054-0,Series 30 - Random Box,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-0.jpg
+71054-1,Spring Elf,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-1.jpg
+71054-10,Teddy Bear Fan,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-10.jpg
+71054-11,Dog Agility Trainer,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-11.jpg
+71054-12,Gameshow Host,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-12.jpg
+71054-13,Series 30 - Complete - All Sets,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-13.jpg
 71054-14,Series 30 - Sealed Box,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-14.jpg
+71054-2,Florist,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-2.jpg
+71054-3,Champion Knight,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-3.jpg
+71054-4,Spa Customer,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-4.jpg
+71054-5,Cyber Samurai,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-5.jpg
+71054-6,Neo Drifter,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-6.jpg
+71054-7,Kaiju Crab Monster,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-7.jpg
+71054-8,Gondola Fan,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-8.jpg
+71054-9,Treehouse Defender,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-9.jpg
 71055-0,F1 Collectible Race Cars Series 2 - Random Box,2027,800,0,https://cdn.rebrickable.com/media/sets/71055-0.jpg
 71055-14,F1 Collectible Race Cars Series 2 - Sealed Box,2027,800,0,https://cdn.rebrickable.com/media/sets/71055-14.jpg
 710-6,Baseplate Assortment,1984,443,10,https://cdn.rebrickable.com/media/sets/710-6.jpg
@@ -24083,7 +24096,7 @@ set_num,name,year,theme_id,num_parts,img_url
 9091-1,Playhouse Set,2010,516,125,https://cdn.rebrickable.com/media/sets/9091-1.jpg
 9092-1,Crazy Demon,2012,112,86,https://cdn.rebrickable.com/media/sets/9092-1.jpg
 9093-1,Bone Cruncher,2012,112,87,https://cdn.rebrickable.com/media/sets/9093-1.jpg
-9094-1,Star Striker,2012,112,89,https://cdn.rebrickable.com/media/sets/9094-1.jpg
+9094-1,Star Striker,2012,112,88,https://cdn.rebrickable.com/media/sets/9094-1.jpg
 9095-1,Nitro Predator,2012,112,87,https://cdn.rebrickable.com/media/sets/9095-1.jpg
 9-1,Universal Building Set,1978,465,116,https://cdn.rebrickable.com/media/sets/9-1.jpg
 910001-1,Castle in the Forest,2021,719,1954,https://cdn.rebrickable.com/media/sets/910001-1.jpg
@@ -25809,16 +25822,16 @@ set_num,name,year,theme_id,num_parts,img_url
 9781837252268-1,DC Comics Batman: Silly Stickers,2026,760,0,https://cdn.rebrickable.com/media/sets/9781837252268-1.jpg
 9781837252336-1,Official Annual 2027,2026,761,0,https://cdn.rebrickable.com/media/sets/9781837252336-1.jpg
 9781837252343-1,Harry Potter: Official Yearbook 2027,2026,761,0,https://cdn.rebrickable.com/media/sets/9781837252343-1.jpg
-9781837252510-1,Marvel Super Heroes: Iron-Man: Hero in Action,2026,761,0,https://cdn.rebrickable.com/media/sets/9781837252510-1.jpg
+9781837252510-1,Marvel Super Heroes: Iron-Man: Hero in Action,2026,761,5,https://cdn.rebrickable.com/media/sets/9781837252510-1.jpg
 9781837252657-1,Star Wars: Rise of a Jedi,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252657-1.jpg
 9781837252671-1,Marvel Super Heroes: Spidey and His Amazing Friends: Adventures on Spider Island,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252671-1.jpg
-9781837252718-1,Harry Potter: Journey to Hogwarts,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252718-1.jpg
+9781837252718-1,Harry Potter: Journey to Hogwarts,2027,761,25,https://cdn.rebrickable.com/media/sets/9781837252718-1.jpg
 9781837252725-1,Botanicals: Colouring Art,2027,760,0,https://cdn.rebrickable.com/media/sets/9781837252725-1.jpg
 9781837252732-1,Ninjago: Lloyd's Battle Missions,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252732-1.jpg
 9781837252749-1,Marvel Super Heroes: Spidey and His Amazing Friends: Spidey to the Rescue,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252749-1.jpg
 9781837252756-1,Star Wars: Explore the Galaxy: Search & Find Sticker Activity,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252756-1.jpg
 9781837252763-1,Marvel Super Heroes: Ghost-Spider's Adventures,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252763-1.jpg
-9781837252770-1,Minecraft: Mob House Mission: Search & Find Sticker Activity,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252770-1.jpg
+9781837252770-1,Minecraft: Mob House Mission: Search & Find Sticker Activity,2027,761,5,https://cdn.rebrickable.com/media/sets/9781837252770-1.jpg
 9781837252787-1,Minecraft: Tiny Mobs: Wolf Pup,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252787-1.jpg
 9781837252794-1,Minecraft: Tiny Mobs: Chicken,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252794-1.jpg
 9781837252800-1,Tiny Robots: Construction,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252800-1.jpg
@@ -27658,6 +27671,7 @@ L0002206-1,Cole,2026,435,11,https://cdn.rebrickable.com/media/sets/l0002206-1.jp
 L0002207-1,Acid Monster,2026,435,8,https://cdn.rebrickable.com/media/sets/l0002207-1.jpg
 L0002208-1,Arin,2026,435,12,https://cdn.rebrickable.com/media/sets/l0002208-1.jpg
 L0002209-1,Loyalist,2026,435,7,https://cdn.rebrickable.com/media/sets/l0002209-1.jpg
+L0002210-1,Kai,2026,435,6,https://cdn.rebrickable.com/media/sets/l0002210-1.jpg
 L0002212-1,Zane-Mech,2026,435,99,https://cdn.rebrickable.com/media/sets/l0002212-1.jpg
 L0002213-1,Kai vs. Rox,2026,435,13,https://cdn.rebrickable.com/media/sets/l0002213-1.jpg
 L0002214-1,Jay and Mutation Monster,2026,435,24,https://cdn.rebrickable.com/media/sets/l0002214-1.jpg
@@ -28091,7 +28105,6 @@ LMP301A-1,Star Wars: Darth Vader on the Rebel Hunt,2019,759,0,https://cdn.rebric
 LMP301B-1,Star Wars: C-3PO Lends a Hand,2019,759,0,https://cdn.rebrickable.com/media/sets/lmp301b-1.jpg
 LN0154200-1,Ninjago Lloyd Lunch Bag,2025,733,0,https://cdn.rebrickable.com/media/sets/ln0154200-1.jpg
 LNC6423-1,Harry Potter: Magical Fun,2025,761,7,https://cdn.rebrickable.com/media/sets/lnc6423-1.jpg
-LNC6429-1,Harry Potter: Podróż do Hogwartu,2027,761,25,https://cdn.rebrickable.com/media/sets/lnc6429-1.jpg
 LNC6733-1,Ninjago: Dragons Rising: The Dragon Catcher,2024,761,9,https://cdn.rebrickable.com/media/sets/lnc6733-1.jpg
 LNH5701-1,Marvel Super Heroes: Avengers: Assemble the Avengers,2026,761,0,https://cdn.rebrickable.com/media/sets/lnh5701-1.jpg
 LNJ257622-1,HYPE X LEGO NINJAGO Nya T-Shirt,2021,799,0,https://cdn.rebrickable.com/media/sets/lnj257622-1.jpg
@@ -28327,7 +28340,6 @@ MS1048-1,Mindstorms RF ID Sensor,2008,259,3,https://cdn.rebrickable.com/media/se
 MS1049-1,Mindstorms Keyfob Transponder,2008,259,10,https://cdn.rebrickable.com/media/sets/ms1049-1.jpg
 MS1060-1,Mindstorms NXT Touch Sensor Multiplexer,2009,259,1,https://cdn.rebrickable.com/media/sets/ms1060-1.jpg
 MSC6701-1,Ninjago: Amazing Minifigure Coloring Book,2026,760,0,https://cdn.rebrickable.com/media/sets/msc6701-1.jpg
-MSF5205-1,Minecraft: Domy mobów,2027,761,5,https://cdn.rebrickable.com/media/sets/msf5205-1.jpg
 MT0461600-1,Bricks Mesh Tote Bag,2024,777,0,https://cdn.rebrickable.com/media/sets/mt0461600-1.jpg
 MT0461650-1,Shark Suit Guy Mesh Tote Bag,2024,777,0,https://cdn.rebrickable.com/media/sets/mt0461650-1.jpg
 MT0461700-1,Surfer Girl Mesh Tote Bag,2024,777,0,https://cdn.rebrickable.com/media/sets/mt0461700-1.jpg
