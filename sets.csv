@@ -5825,6 +5825,22 @@ set_num,name,year,theme_id,num_parts,img_url
 322-4,Educational Gear Set,1969,523,43,https://cdn.rebrickable.com/media/sets/322-4/3596.jpg
 3225-1,Classic Train,1998,236,282,https://cdn.rebrickable.com/media/sets/3225-1/80827.jpg
 3226-1,Cars and Planes,1998,399,311,https://cdn.rebrickable.com/media/sets/3226-1/487.jpg
+32281447533-1,Gray Star Wars Duvet Set - 3 Piece Twin,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447533-1/185818.jpg
+32281447540-1,Gray Star Wars Duvet Set - 4 Piece Full,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447540-1/185816.jpg
+32281447557-1,Gray Star Wars Duvet Set - 4 Piece Queen,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447557-1/185817.jpg
+32281447564-1,Blue Star Wars Duvet Set - 5 Piece Twin,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447564-1/185826.jpg
+32281447571-1,Blue Star Wars Duvet Set - 7 Piece Full,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447571-1/185825.jpg
+32281447588-1,Blue Star Wars Duvet Set - 7 Piece Queen,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447588-1/185824.jpg
+32281447656-1,Blue Kids Plush Throw Travel Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447656-1/185812.jpg
+32281447663-1,Blue Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447663-1/185804.jpg
+32281447670-1,Large Blue Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447670-1/185810.jpg
+32281447687-1,White Kids Plush Throw Travel Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447687-1/185808.jpg
+32281447694-1,White Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447694-1/185822.jpg
+32281447700-1,Large White Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447700-1/185823.jpg
+32281447748-1,Green Kids Plush Throw Travel Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447748-1/185830.jpg
+32281447809-1,Teal Duvet Set - 3 Piece Twin,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447809-1/185829.jpg
+32281447816-1,Teal Duvet Set - 4 Piece Full,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447816-1/185827.jpg
+32281447823-1,Teal Duvet Set - 4 Piece Queen,2026,733,0,https://cdn.rebrickable.com/media/sets/32281447823-1/185828.jpg
 323-1,Train,1964,365,253,https://cdn.rebrickable.com/media/sets/323-1/86557.jpg
 3233-1,Fantasy Bird,1998,729,32,https://cdn.rebrickable.com/media/sets/3233-1/12068.jpg
 3234-1,Fantasy Boat,1998,399,28,https://cdn.rebrickable.com/media/sets/3234-1/5427.jpg
@@ -9003,6 +9019,7 @@ set_num,name,year,theme_id,num_parts,img_url
 42685-1,Heartlake City Fashion Show,2026,494,410,https://cdn.rebrickable.com/media/sets/42685-1/165153.jpg
 4268591-1,DUPLO Small Knight Shield,2008,737,0,https://cdn.rebrickable.com/media/sets/4268591-1/83438.jpg
 42686-1,Fun Indoor Playground,2026,494,668,https://cdn.rebrickable.com/media/sets/42686-1/165118.jpg
+42686-1-s1,Toy Bunny Ride,2026,494,69,https://cdn.rebrickable.com/media/sets/42686-1-s1/185833.jpg
 42687-1,Liann's Family House,2026,494,946,https://cdn.rebrickable.com/media/sets/42687-1/163919.jpg
 42688-1,Horse Stable and Riding Academy,2026,494,750,https://cdn.rebrickable.com/media/sets/42688-1/165159.jpg
 42689-1,Heartlake City Friends Club House,2026,494,794,https://cdn.rebrickable.com/media/sets/42689-1/164849.jpg
@@ -12473,7 +12490,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5010355-1,ReBuild Activity Cards: Space,2024,741,25,https://cdn.rebrickable.com/media/sets/5010355-1/156558.jpg
 5010356-1,ReBuild Activity Cards: Animals,2024,741,25,https://cdn.rebrickable.com/media/sets/5010356-1/156550.jpg
 5010357-1,ReBuild Activity Cards: Magic,2024,741,25,https://cdn.rebrickable.com/media/sets/5010357-1/156554.jpg
-5010358-1,ReCreate Activity Cards: Castle,2025,741,26,https://cdn.rebrickable.com/media/sets/5010358-1/156398.jpg
+5010358-1,ReCreate Activity Cards: Castle,2025,741,25,https://cdn.rebrickable.com/media/sets/5010358-1/156398.jpg
 5010359-1,ReCreate Activity Cards: Tech,2025,741,25,https://cdn.rebrickable.com/media/sets/5010359-1/168428.jpg
 5010360-1,ReCreate Activity Cards: Pets,2025,741,0,https://cdn.rebrickable.com/media/sets/5010360-1/170595.jpg
 5010361-1,Ninjago: Dragons Rising: ReCreate Activity Cards: Ninja Adventures,2025,741,0,https://cdn.rebrickable.com/media/sets/5010361-1/156399.jpg
@@ -15847,7 +15864,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6446258-1,I [Heart] LEGO Store Century City Tile,2023,408,1,
 6446842-1,I [Heart] LEGO Store Prague Tile,2022,408,1,https://cdn.rebrickable.com/media/sets/6446842-1/173686.jpg
 6447-1,Dumper,1999,106,48,https://cdn.rebrickable.com/media/sets/6447-1/11689.jpg
-6450-1,Mobile Police Truck,1986,67,84,https://cdn.rebrickable.com/media/sets/6450-1/9819.jpg
+6450-1,Mobile Police Truck,1986,67,78,https://cdn.rebrickable.com/media/sets/6450-1/9819.jpg
 645-1,Police Helicopter,1979,67,56,https://cdn.rebrickable.com/media/sets/645-1/91328.jpg
 6451-1,River Response,1998,92,153,https://cdn.rebrickable.com/media/sets/6451-1/14265.jpg
 6451545-1,Sewing Machine,2022,598,41,https://cdn.rebrickable.com/media/sets/6451545-1/114707.jpg
@@ -16879,7 +16896,7 @@ set_num,name,year,theme_id,num_parts,img_url
 66687-1,Friends Value Pack,2021,494,0,https://cdn.rebrickable.com/media/sets/66687-1/122175.jpg
 6668941-1,Trophy,2026,776,41,https://cdn.rebrickable.com/media/sets/6668941-1/180331.jpg
 6669-1,Diesel Daredevil,1991,67,90,https://cdn.rebrickable.com/media/sets/6669-1/4361.jpg
-6669168-1,Sports Car,2026,408,54,https://cdn.rebrickable.com/media/sets/6669168-1/178009.jpg
+6669168-1,Race Car,2026,408,54,https://cdn.rebrickable.com/media/sets/6669168-1/178009.jpg
 66700-1,Series 22 - 6 Pack,2022,718,0,https://cdn.rebrickable.com/media/sets/66700-1/96936.jpg
 6670-1,Rescue Rig,1993,67,114,https://cdn.rebrickable.com/media/sets/6670-1/11495.jpg
 6670124-1,Giraffe Surprise,2026,157,101,https://cdn.rebrickable.com/media/sets/6670124-1/182432.jpg
@@ -18661,21 +18678,21 @@ set_num,name,year,theme_id,num_parts,img_url
 71053-8,Pinocchio,2026,798,5,https://cdn.rebrickable.com/media/sets/71053-8/179318.jpg
 71053-9,Big Bad Wolf,2026,798,5,https://cdn.rebrickable.com/media/sets/71053-9/179317.jpg
 71054-0,Series 30 - Random Box,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-0/184188.jpg
-71054-1,Spring Elf,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-1/185401.jpg
-71054-10,Teddy Bear Fan,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-10/185428.jpg
-71054-11,Dog Agility Trainer,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-11/185431.jpg
-71054-12,Gameshow Host,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-12/185432.jpg
+71054-1,Spring Elf,2027,802,7,https://cdn.rebrickable.com/media/sets/71054-1/185401.jpg
+71054-10,Teddy Bear Fan,2027,802,9,https://cdn.rebrickable.com/media/sets/71054-10/185428.jpg
+71054-11,Dog Agility Trainer,2027,802,10,https://cdn.rebrickable.com/media/sets/71054-11/185431.jpg
+71054-12,Gameshow Host,2027,802,7,https://cdn.rebrickable.com/media/sets/71054-12/185432.jpg
 71054-13,Series 30 - Complete - All Sets,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-13/184173.jpg
 71054-14,Series 30 - Sealed Box,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-14/184196.jpg
 71054-15,Series 30 - Tower Box,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-15/185735.jpg
-71054-2,Florist,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-2/185404.jpg
-71054-3,Champion Knight,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-3/185407.jpg
-71054-4,Spa Customer,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-4/185410.jpg
-71054-5,Cyber Samurai,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-5/185413.jpg
-71054-6,Neo Drifter,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-6/185416.jpg
-71054-7,Kaiju Crab Monster,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-7/185419.jpg
-71054-8,Gondola Fan,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-8/185422.jpg
-71054-9,Treehouse Defender,2027,802,0,https://cdn.rebrickable.com/media/sets/71054-9/185425.jpg
+71054-2,Florist,2027,802,11,https://cdn.rebrickable.com/media/sets/71054-2/185404.jpg
+71054-3,Champion Knight,2027,802,10,https://cdn.rebrickable.com/media/sets/71054-3/185407.jpg
+71054-4,Spa Customer,2027,802,9,https://cdn.rebrickable.com/media/sets/71054-4/185410.jpg
+71054-5,Cyber Samurai,2027,802,7,https://cdn.rebrickable.com/media/sets/71054-5/185413.jpg
+71054-6,Neo Drifter,2027,802,8,https://cdn.rebrickable.com/media/sets/71054-6/185416.jpg
+71054-7,Kaiju Crab Monster,2027,802,10,https://cdn.rebrickable.com/media/sets/71054-7/185419.jpg
+71054-8,Gondola Fan,2027,802,8,https://cdn.rebrickable.com/media/sets/71054-8/185422.jpg
+71054-9,Treehouse Defender,2027,802,8,https://cdn.rebrickable.com/media/sets/71054-9/185425.jpg
 71055-0,F1 Collectible Race Cars Series 2 - Random Box,2027,800,0,https://cdn.rebrickable.com/media/sets/71055-0/183862.jpg
 71055-14,F1 Collectible Race Cars Series 2 - Sealed Box,2027,800,0,https://cdn.rebrickable.com/media/sets/71055-14/183860.jpg
 710-6,Baseplate Assortment,1984,443,10,https://cdn.rebrickable.com/media/sets/710-6/12118.jpg
@@ -20689,6 +20706,11 @@ set_num,name,year,theme_id,num_parts,img_url
 76466-1,Sorcerer's Stone – Collectors' Edition,2026,246,1571,https://cdn.rebrickable.com/media/sets/76466-1/164115.jpg
 76467-1,Luna Lovegood's House,2026,246,764,https://cdn.rebrickable.com/media/sets/76467-1/164125.jpg
 76469-1,Dobby the Free Elf,2026,246,379,https://cdn.rebrickable.com/media/sets/76469-1/172399.jpg
+76469-1-s1,Dobby’s Wicked Trainer,2026,246,17,https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg
+76469-1-s2,Tom Riddle's Diary and Sock,2026,246,14,https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg
+76469-1-s3,Skele-Gro Potion Bottle,2026,246,10,https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg
+76469-1-s5,The Slytherin Locket,2026,246,7,https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg
+76469-1-s6,Fork,2026,246,8,https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg
 76470-1,Enchanted Flying Ford Anglia,2026,246,868,https://cdn.rebrickable.com/media/sets/76470-1/164132.jpg
 7647-1,MX-41 Switch Fighter,2008,137,235,https://cdn.rebrickable.com/media/sets/7647-1/2639.jpg
 76471-1,Knockturn Alley Wizarding Shops,2026,246,788,https://cdn.rebrickable.com/media/sets/76471-1/172400.jpg
@@ -26066,8 +26088,6 @@ set_num,name,year,theme_id,num_parts,img_url
 9788325347208-1,Harry Potter: Playtime Companions,2025,761,7,https://cdn.rebrickable.com/media/sets/9788325347208-1/146820.jpg
 9788325347215-1,Ninjago: Dragons Rising: The Heat is On,2025,761,10,https://cdn.rebrickable.com/media/sets/9788325347215-1/169605.jpg
 9788325348137-1,ReCreate Activity Cards: Spring,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348137-1/170634.jpg
-9788325348304-1,ReCreate Activity Cards: Vehicles,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348304-1/170645.jpg
-9788325348311-1,Ninjago: Dragons Rising: ReCreate Activity Cards: Ninja in Action,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348311-1/170646.jpg
 9788325348380-1,Ninjago: Dragons Rising: Time to Play,2025,761,8,
 9788325348397-1,Harry Potter: Time to Play!,2025,761,8,https://cdn.rebrickable.com/media/sets/9788325348397-1/183300.jpg
 9788325348403-1,DC Comics Super Heroes: Time to Play,2025,761,9,
@@ -26634,7 +26654,7 @@ DATABASE-2011,2011 - Unused Parts Database Set,2011,746,35,https://cdn.rebrickab
 DATABASE-2012,2012 - Unused Parts Database Set,2012,746,67,https://cdn.rebrickable.com/media/sets/database-2012/121144.jpg
 DATABASE-2013,2013 - Unused Parts Database Set,2013,746,38,https://cdn.rebrickable.com/media/sets/database-2013/121166.jpg
 DATABASE-2014,2014 - Unused Parts Database Set,2014,746,31,https://cdn.rebrickable.com/media/sets/database-2014/121142.jpg
-DATABASE-2015,2015 - Unused Parts Database Set,2015,746,58,https://cdn.rebrickable.com/media/sets/database-2015/121165.jpg
+DATABASE-2015,2015 - Unused Parts Database Set,2015,746,59,https://cdn.rebrickable.com/media/sets/database-2015/121165.jpg
 DATABASE-2016,2016 - Unused Parts Database Set,2016,746,40,https://cdn.rebrickable.com/media/sets/database-2016/121168.jpg
 DATABASE-2017,2017 - Unused Parts Database Set,2017,746,45,https://cdn.rebrickable.com/media/sets/database-2017/121170.jpg
 DATABASE-2018,2018 - Unused Parts Database Set,2018,746,63,https://cdn.rebrickable.com/media/sets/database-2018/121167.jpg
@@ -26714,6 +26734,8 @@ DUFFLEBAG-2,Minifigure Motion Duffle Bag,2021,777,0,https://cdn.rebrickable.com/
 DUPLOGAME-1,"Playground, Preschool Counting Game",2001,504,17,
 DUPLOVP-1,Value Pack,1984,504,0,
 DUTCHVANDER-1,"""Dutch"" Vander",2021,501,4,https://cdn.rebrickable.com/media/sets/dutchvander-1/86573.jpg
+DUVET-1,White Duvet Set - 7 Piece Full,2026,733,0,https://cdn.rebrickable.com/media/sets/duvet-1/185831.jpg
+DUVET-2,White Duvet Set - 7 Piece Queen,2026,733,0,https://cdn.rebrickable.com/media/sets/duvet-2/185832.jpg
 DVD-1,DC - Shazam: Magic and Monsters (DVD),2020,730,0,https://cdn.rebrickable.com/media/sets/dvd-1/85665.jpg
 DVD-10,DC - Batman: Family Matters,2019,730,0,https://cdn.rebrickable.com/media/sets/dvd-10/85694.jpg
 DVD-11,Jurassic World: Collection (DVD),2020,730,0,https://cdn.rebrickable.com/media/sets/dvd-11/163624.jpg
@@ -28728,14 +28750,21 @@ TerapiI-2,Therapy I with Duplo,1969,516,1,https://cdn.rebrickable.com/media/sets
 TerapiII-1,Therapy II,1965,507,1,https://cdn.rebrickable.com/media/sets/terapiii-1/180940.jpg
 TerapiIII-1,Therapy III,1965,507,1,https://cdn.rebrickable.com/media/sets/terapiiii-1/180941.jpg
 THROW-1,LEGOLAND Totally Bricks of the Heart Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-1/83753.jpg
+THROW-10,Multi Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-10/185813.jpg
 THROW-11,LEGOLAND Lloyd Free Energy Throw,2022,733,0,https://cdn.rebrickable.com/media/sets/throw-11/143511.jpg
+THROW-12,Star Wars Multi Kids Plush Throw Travel Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-12/185819.jpg
 THROW-13,LEGOLAND Building Blocks Throw,2022,733,0,https://cdn.rebrickable.com/media/sets/throw-13/143724.jpg
 THROW-14,LEGOLAND Kai Ninja Shadows Throw,2022,733,0,https://cdn.rebrickable.com/media/sets/throw-14/143725.jpg
+THROW-15,Star Wars Multi Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-15/185820.jpg
+THROW-16,Large Star Wars Multi Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-16/185821.jpg
 THROW-2,LEGOLAND City Foiled Again Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-2/83756.jpg
 THROW-3,LEGOLAND Ninjago Year of the Dragon Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-3/83760.jpg
 THROW-4,LEGOLAND Unicorn Girl Wishes Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-4/83761.jpg
 THROW-5,DUPLO Land Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-5/83819.jpg
 THROW-6,Systar Sisterhood Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-6/83820.jpg
+THROW-7,Multi Kids Plush Throw Travel Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-7/185806.jpg
+THROW-8,Multi Kids Bath Pool Beach Towel,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-8/185807.jpg
+THROW-9,Large Multi Kids Plush Throw Blanket,2026,733,0,https://cdn.rebrickable.com/media/sets/throw-9/185809.jpg
 TICKET-1,Star Wars Episode III - Revenge of the Sith Movie Premiere Ticket,2005,158,1,
 TIEFIGHTER-1,TIE Fighter,2014,158,12,https://cdn.rebrickable.com/media/sets/tiefighter-1/8928.jpg
 TIMELEGO021EN-1,90 Years of Play Card Game,2023,741,0,
@@ -28764,6 +28793,9 @@ TOUCAN-1,Toucan,2018,408,26,https://cdn.rebrickable.com/media/sets/toucan-1/6081
 TOWEL-1,Cars Microfiber Towel,2020,733,0,https://cdn.rebrickable.com/media/sets/towel-1/74004.jpg
 TOWEL-2,LEGOLAND Shark Boy Towel,2020,733,0,https://cdn.rebrickable.com/media/sets/towel-2/83825.jpg
 TOWEL-3,LEGOLAND Mermaid Girl Towel,2020,733,0,https://cdn.rebrickable.com/media/sets/towel-3/83826.jpg
+TOWEL-4,Blue Kids Bath Pool Beach Towel,2026,733,0,https://cdn.rebrickable.com/media/sets/towel-4/185805.jpg
+TOWEL-5,Orange Kids Bath Pool Beach Towel,2026,733,0,https://cdn.rebrickable.com/media/sets/towel-5/185814.jpg
+TOWEL-6,Blue Kids Bath Pool Beach Towel,2026,733,0,https://cdn.rebrickable.com/media/sets/towel-6/185815.jpg
 TOYFAIR1998-1,Technic Figure Cyber Person [Toy Fair Nuernberg Promotion],1998,3,1,https://cdn.rebrickable.com/media/sets/toyfair1998-1/17377.jpg
 TOYFAIR2003-1,Make and Create Basic Set (Toyfair Nuernberg Promotion),2003,34,16,
 TOYFAIR2005-1,Darth Vader: 56. International Toy Fair Nuernberg,2005,158,4,https://cdn.rebrickable.com/media/sets/toyfair2005-1/14464.jpg
@@ -28776,7 +28808,7 @@ TRADINGCARD-10,Crée Ton Monde Trading Cards - Random Pack (3 Cards) (French Ver
 TRADINGCARD-11,Crée Ton Monde Trading Cards - Random Pack (3 Cards) (French Version) - Sealed Box,2018,501,0,
 TRADINGCARD-12,Create the World Trading Cards (Danish/French Version),2017,746,144,https://cdn.rebrickable.com/media/sets/tradingcard-12/156992.jpg
 TRADINGCARD-13,Vytváraj Svet Nálepiek: Úžasný Život - Random Pack (Slovak Version) - Sealed Box,2022,501,0,
-TRADINGCARD-15,Minecraft Trading Cards Series 1,2024,746,21,https://cdn.rebrickable.com/media/sets/tradingcard-15/168937.jpg
+TRADINGCARD-15,Minecraft Trading Cards Series 1,2024,746,131,https://cdn.rebrickable.com/media/sets/tradingcard-15/168937.jpg
 TRADINGCARD-16,Minecraft Trading Cards Series 2: Boom-Bastic,2025,746,296,https://cdn.rebrickable.com/media/sets/tradingcard-16/168940.jpg
 TRADINGCARD-17,Minecraft Sticker Collection: Adventure Mode,2025,501,0,https://cdn.rebrickable.com/media/sets/tradingcard-17/168961.jpg
 TRADINGCARD-18,Minecraft Trading Cards Series 3: On Fire,2026,746,253,https://cdn.rebrickable.com/media/sets/tradingcard-18/182192.jpg
