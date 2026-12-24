@@ -6775,7 +6775,7 @@ set_num,name,year,theme_id,num_parts,img_url
 4002019-1,Yuletide Squadron Xmas-Wing Starfighter,2019,599,1039,https://cdn.rebrickable.com/media/sets/4002019-1/10859.jpg
 4002020-1,Celebrating 40 Years of Hands-on Learning,2020,599,919,https://cdn.rebrickable.com/media/sets/4002020-1/78874.jpg
 4002021-1,The Temple of Celebrations,2021,599,1312,https://cdn.rebrickable.com/media/sets/4002021-1/106985.jpg
-4002022-1,10 Years Of Friendship,2022,494,1211,https://cdn.rebrickable.com/media/sets/4002022-1/115278.jpg
+4002022-1,10 Years Of Friendship,2022,599,1211,https://cdn.rebrickable.com/media/sets/4002022-1/115278.jpg
 4002023-1,Gingerbread House,2023,227,1465,https://cdn.rebrickable.com/media/sets/4002023-1/134178.jpg
 4002024-1,LEGO Factories National Animals,2024,599,1601,https://cdn.rebrickable.com/media/sets/4002024-1/152345.jpg
 4002025-1,Toy Store,2025,599,1769,https://cdn.rebrickable.com/media/sets/4002025-1/165557.jpg
@@ -7792,7 +7792,7 @@ set_num,name,year,theme_id,num_parts,img_url
 40972-1,Crocs,2026,598,7,https://cdn.rebrickable.com/media/sets/40972-1/167390.jpg
 40973-1,Crocs Multi,2026,598,16,https://cdn.rebrickable.com/media/sets/40973-1/167531.jpg
 40975-1,Mini Hogwarts Castle,2026,246,700,https://cdn.rebrickable.com/media/sets/40975-1/179064.jpg
-40976-1,Prosperity Lion,2026,686,0,https://cdn.rebrickable.com/media/sets/40976-1/182853.jpg
+40976-1,Prosperity Lion,2026,686,411,https://cdn.rebrickable.com/media/sets/40976-1/182853.jpg
 40977-1,Hearts of Love,2027,232,0,https://cdn.rebrickable.com/media/sets/40977-1/184461.jpg
 4098-1,High Flyers,2003,204,197,https://cdn.rebrickable.com/media/sets/4098-1/2879.jpg
 4099-1,Robobots,2003,204,326,https://cdn.rebrickable.com/media/sets/4099-1/3105.jpg
@@ -9155,6 +9155,7 @@ set_num,name,year,theme_id,num_parts,img_url
 43031-1,Olivia Rodrigo’s Dual Guitar,2026,787,1228,https://cdn.rebrickable.com/media/sets/43031-1/176869.jpg
 43032-1,FIFA World Cup 2026 Official Emblem,2026,787,298,https://cdn.rebrickable.com/media/sets/43032-1/170952.jpg
 43033-1,2026 U.S. Soccer National Team Jersey,2026,787,167,https://cdn.rebrickable.com/media/sets/43033-1/170964.jpg
+43036-1,Lamine Yamal – Football Highlights,2027,787,0,https://cdn.rebrickable.com/media/sets/43036-1/185896.jpg
 4304-1,Chopper Cop,1998,94,24,https://cdn.rebrickable.com/media/sets/4304-1/8691.jpg
 4305-1,Xcyber,1997,144,36,https://cdn.rebrickable.com/media/sets/4305-1/1683.jpg
 43057-1,F1 Race Week Calendar 2027,2027,787,0,https://cdn.rebrickable.com/media/sets/43057-1/185560.jpg
@@ -10457,7 +10458,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5002797-1,Marvel Super Heroes - Xbox 360,2014,742,0,https://cdn.rebrickable.com/media/sets/5002797-1/83963.jpg
 5002804-1,2 x 4 Brick Key Light (Green),2013,503,0,https://cdn.rebrickable.com/media/sets/5002804-1/85436.jpg
 5002805-1,2 x 4 Brick Key Light (Blue),2013,503,0,https://cdn.rebrickable.com/media/sets/5002805-1/85440.jpg
-50028-1,Year of the Goat,2026,779,0,https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg
+50028-1,Year of the Goat,2026,779,167,https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg
 5002812-1,Classic Spaceman Minifigure,2014,126,18,https://cdn.rebrickable.com/media/sets/5002812-1/40525.jpg
 5002813-1,Train Ornament,2014,228,26,https://cdn.rebrickable.com/media/sets/5002813-1/41881.jpg
 5002887-1,The LEGO Book,2009,758,0,https://cdn.rebrickable.com/media/sets/5002887-1/17460.jpg
@@ -11926,6 +11927,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5007803-1,Foldable Pencil Case,2023,739,0,https://cdn.rebrickable.com/media/sets/5007803-1/125399.jpg
 5007804-1,Friends Iron-On Patches,2023,501,0,https://cdn.rebrickable.com/media/sets/5007804-1/118674.jpg
 5007805-1,New Friends Wristbands,2023,501,0,https://cdn.rebrickable.com/media/sets/5007805-1/118727.jpg
+5007810-1,Elf Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/5007810-1/165786.jpg
 5007811-1,Chocolate Bunny Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/5007811-1/141934.jpg
 5007812-1,Bunny Suit Guy Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/5007812-1/161572.jpg
 5007815-1,"I [Heart] The LEGO Store Battersea, London Tote Bag",2023,777,0,https://cdn.rebrickable.com/media/sets/5007815-1/123055.jpg
@@ -12630,6 +12632,13 @@ set_num,name,year,theme_id,num_parts,img_url
 5011-1,9V Basic Motor,1992,443,1,https://cdn.rebrickable.com/media/sets/5011-1/4512.jpg
 5011100-1,Snowman Small Plush Minifigure,2026,735,0,https://cdn.rebrickable.com/media/sets/5011100-1/182324.jpg
 5011101-1,Gingerbread Man Small Plush Minifigure,2026,735,0,https://cdn.rebrickable.com/media/sets/5011101-1/183338.jpg
+5011142-1,Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School,2026,799,0,https://cdn.rebrickable.com/media/sets/5011142-1/185897.jpg
+5011143-1,Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School,2026,799,0,https://cdn.rebrickable.com/media/sets/5011143-1/185902.jpg
+5011148-1,Nike x LEGO Collection Hoodie,2026,799,0,https://cdn.rebrickable.com/media/sets/5011148-1/185898.jpg
+5011149-1,Nike x LEGO Collection Big Kids’ Cargo Pants,2026,799,0,https://cdn.rebrickable.com/media/sets/5011149-1/185899.jpg
+5011150-1,Nike x LEGO Collection 365 T-Shirt – Yellow,2026,799,0,https://cdn.rebrickable.com/media/sets/5011150-1/185903.jpg
+5011151-1,Nike x LEGO Collection Hoodie 365 – Gamma Blue,2026,799,0,https://cdn.rebrickable.com/media/sets/5011151-1/185900.jpg
+5011152-1,Nike x LEGO Collection Hoodie 365 – Copa,2026,799,0,https://cdn.rebrickable.com/media/sets/5011152-1/185901.jpg
 5011153-1,Nike x LEGO Collection Varsity Elite Backpack,2026,777,0,https://cdn.rebrickable.com/media/sets/5011153-1/183781.jpg
 5011164-1,Fig Beetle Garden,2026,769,0,https://cdn.rebrickable.com/media/sets/5011164-1/182345.jpg
 5011169-1,Halloween Window Stickers,2026,501,0,https://cdn.rebrickable.com/media/sets/5011169-1/181563.jpg
@@ -12657,6 +12666,7 @@ set_num,name,year,theme_id,num_parts,img_url
 5011204-1,Pop Quiz Lunch Box Little Herschel - Monogram Multicolor,2026,733,0,https://cdn.rebrickable.com/media/sets/5011204-1/182217.jpg
 5011205-1,Pop Quiz Lunch Box Little Herschel - Monogram Color Block,2026,733,0,https://cdn.rebrickable.com/media/sets/5011205-1/182215.jpg
 5011215-1,City Activity Set,2026,501,0,https://cdn.rebrickable.com/media/sets/5011215-1/181590.jpg
+5011317-1,LEGO Ideas Godzilla Poster,2026,736,0,https://cdn.rebrickable.com/media/sets/5011317-1/183350.jpg
 5012-1,Soccer Player with Goal,2003,462,15,https://cdn.rebrickable.com/media/sets/5012-1/1293.jpg
 501-3,JUMBO Pull Toy,1966,369,9,
 5013-1,Basketball,2003,459,25,https://cdn.rebrickable.com/media/sets/5013-1/9131.jpg
@@ -15750,7 +15760,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6393-1,Big Rig Truck Stop,1987,67,635,https://cdn.rebrickable.com/media/sets/6393-1/425.jpg
 6394-1,Metro Park & Service Tower,1988,67,627,https://cdn.rebrickable.com/media/sets/6394-1/55747.jpg
 6394783-1,Lunar New Year 4-in-1 Builds,2022,686,60,https://cdn.rebrickable.com/media/sets/6394783-1/114697.jpg
-6394850-1,Hangzhou Brand Store Opening Associate Figure,2021,408,129,
+6394850-1,Hangzhou Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394850-1/185895.jpg
 6394851-1,Disneytown Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394851-1/181594.jpg
 6394852-1,People's Square Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394852-1/182014.jpg
 6394853-1,Wangfujing Brand Store Opening Associate Figure,2021,408,129,https://cdn.rebrickable.com/media/sets/6394853-1/182015.jpg
@@ -20710,11 +20720,6 @@ set_num,name,year,theme_id,num_parts,img_url
 76466-1,Sorcerer's Stone – Collectors' Edition,2026,246,1571,https://cdn.rebrickable.com/media/sets/76466-1/164115.jpg
 76467-1,Luna Lovegood's House,2026,246,764,https://cdn.rebrickable.com/media/sets/76467-1/164125.jpg
 76469-1,Dobby the Free Elf,2026,246,379,https://cdn.rebrickable.com/media/sets/76469-1/172399.jpg
-76469-1-s1,Dobby’s Wicked Trainer,2026,246,17,https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg
-76469-1-s2,Tom Riddle's Diary and Sock,2026,246,14,https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg
-76469-1-s3,Skele-Gro Potion Bottle,2026,246,10,https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg
-76469-1-s5,The Slytherin Locket,2026,246,7,https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg
-76469-1-s6,Fork,2026,246,8,https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg
 76470-1,Enchanted Flying Ford Anglia,2026,246,868,https://cdn.rebrickable.com/media/sets/76470-1/164132.jpg
 7647-1,MX-41 Switch Fighter,2008,137,235,https://cdn.rebrickable.com/media/sets/7647-1/2639.jpg
 76471-1,Knockturn Alley Wizarding Shops,2026,246,788,https://cdn.rebrickable.com/media/sets/76471-1/172400.jpg
@@ -21383,8 +21388,8 @@ set_num,name,year,theme_id,num_parts,img_url
 80120-1,Prosperity Carp Leaping,2026,686,736,https://cdn.rebrickable.com/media/sets/80120-1/171903.jpg
 8012-1,Super Battle Droid,2002,18,378,https://cdn.rebrickable.com/media/sets/8012-1/12937.jpg
 80121-1,Ancient Moon-Gazing Inn,2026,686,1530,https://cdn.rebrickable.com/media/sets/80121-1/171914.jpg
-80122-1,Auspicious Pixiu Under Fortune Tree,2026,686,0,https://cdn.rebrickable.com/media/sets/80122-1/182863.jpg
-80123-1,Spring Festival Voyage,2026,686,0,https://cdn.rebrickable.com/media/sets/80123-1/182884.jpg
+80122-1,Auspicious Pixiu Under Fortune Tree,2026,686,879,https://cdn.rebrickable.com/media/sets/80122-1/182863.jpg
+80123-1,Spring Festival Voyage,2026,686,1529,https://cdn.rebrickable.com/media/sets/80123-1/182884.jpg
 801-3,Space Rocket,1964,756,115,https://cdn.rebrickable.com/media/sets/801-3/697.jpg
 8014-1,Clone Walker Battle Pack,2009,158,80,https://cdn.rebrickable.com/media/sets/8014-1/9667.jpg
 8015-1,Assassin Droids Battle Pack,2009,158,94,https://cdn.rebrickable.com/media/sets/8015-1/124187.jpg
@@ -26669,7 +26674,7 @@ DATABASE-2022,2022 - Unused Parts Database Set,2022,746,75,https://cdn.rebrickab
 DATABASE-2023,2023 - Unused Parts Database Set,2023,746,55,https://cdn.rebrickable.com/media/sets/database-2023/121176.jpg
 DATABASE-2024,2024 - Unused Parts Database Set,2024,746,39,https://cdn.rebrickable.com/media/sets/database-2024/129692.jpg
 DATABASE-2025,2025 - Unused Parts Database Set,2025,746,27,https://cdn.rebrickable.com/media/sets/database-2025/152940.jpg
-DATABASE-2026,2026 - Unused Parts Database Set,2026,746,32,https://cdn.rebrickable.com/media/sets/database-2026/163778.jpg
+DATABASE-2026,2026 - Unused Parts Database Set,2026,746,33,https://cdn.rebrickable.com/media/sets/database-2026/163778.jpg
 DATABASE-2027,2027 - Unused Parts Database Set,2027,746,0,https://cdn.rebrickable.com/media/sets/database-2027/182767.jpg
 DATABASE-HO-1,Database Set for 1:87 Mercedes Sport,1963,746,11,https://cdn.rebrickable.com/media/sets/database-ho-1/128419.jpg
 DATABASE-HO-2,Database Set for 1:87 VW Vans,1958,746,26,https://cdn.rebrickable.com/media/sets/database-ho-2/140462.jpg
@@ -27358,6 +27363,7 @@ HT6368-1,adidas x Classic LEGO Cardboard Organizer,2023,777,0,https://cdn.rebric
 HT6369-1,adidas x Classic LEGO Red Backpack,2023,777,0,https://cdn.rebrickable.com/media/sets/ht6369-1/178644.jpg
 HUBBLEMOSAIC-1,Hubble Image Mosaic,2021,301,179,https://cdn.rebrickable.com/media/sets/hubblemosaic-1/91979.jpg
 HV9635902-1,Nike x LEGO Collection Everyday Essentials Crew Socks,2026,799,0,https://cdn.rebrickable.com/media/sets/hv9635902-1/179874.jpg
+HV9635905-1,Nike x LEGO Collection Everyday Essentials Crew Socks,2026,799,0,https://cdn.rebrickable.com/media/sets/hv9635905-1/185904.jpg
 HZ1507-1,adidas x Classic LEGO Cardboard Pants,2023,799,0,https://cdn.rebrickable.com/media/sets/hz1507-1/179029.jpg
 HZ2901-1,adidas x Classic LEGO Black Waist Bag,2023,777,0,https://cdn.rebrickable.com/media/sets/hz2901-1/178640.jpg
 HZ2902-1,adidas x Classic LEGO Cap,2023,799,0,https://cdn.rebrickable.com/media/sets/hz2902-1/178593.jpg
@@ -27425,6 +27431,7 @@ IG0569-1,adidas Racer TR21 EL x LEGO (Blue Digi Camo) - Kids' Shoes,2023,799,0,h
 IG2884-1,adidas Tech Runner x LEGO (Shock Blue Equipment Yellow) - Big Kids' Shoes,2023,799,0,https://cdn.rebrickable.com/media/sets/ig2884-1/178959.jpg
 IG2885-1,adidas Tech Runner EL x LEGO (Shock Blue Equipment Yellow) - Little Kids' Shoes,2023,799,0,https://cdn.rebrickable.com/media/sets/ig2885-1/178868.jpg
 IG9639-1,adidas Tech Runner J x LEGO (White Black Red) - Kids' Shoes,2023,799,0,https://cdn.rebrickable.com/media/sets/ig9639-1/178985.jpg
+II0286612-1,Nike x LEGO Collection Big Kids' Sportswear T-Shirt - Rush Red,2026,799,0,https://cdn.rebrickable.com/media/sets/ii0286612-1/185927.jpg
 II6062-1,adidas x Classic LEGO Blue Kids' T-Shirt,2023,799,0,https://cdn.rebrickable.com/media/sets/ii6062-1/179584.jpg
 II6063-1,adidas x Classic LEGO Duplo Blue Kids' T-Shirt,2023,799,0,https://cdn.rebrickable.com/media/sets/ii6063-1/179028.jpg
 II6068-1,adidas x Classic LEGO White Graphic Kids' T-Shirt,2023,799,0,https://cdn.rebrickable.com/media/sets/ii6068-1/179563.jpg
@@ -27452,6 +27459,9 @@ IN9106-1,adidas x Classic LEGO Black Crewneck and Pants Set,2023,799,0,https://c
 IN9107-1,adidas x Classic LEGO Purple Sweatshirt and Pants Set,2023,799,0,https://cdn.rebrickable.com/media/sets/in9107-1/179598.jpg
 INDEPENDENCEHALL-1,Independence Hall,2015,598,68,https://cdn.rebrickable.com/media/sets/independencehall-1/92440.jpg
 INDIANAPOLIS-1,"LEGO Store Grand Opening Exclusive Set, Castleton Square, Indianapolis, IN",2011,408,15,https://cdn.rebrickable.com/media/sets/indianapolis-1/1682.jpg
+IO1960412-1,Nike x LEGO Collection Big Kids' T-Shirt - University Blue,2026,799,0,https://cdn.rebrickable.com/media/sets/io1960412-1/185923.jpg
+IO1960612-1,Nike x LEGO Collection Big Kids' T-Shirt - Rush Red,2026,799,0,https://cdn.rebrickable.com/media/sets/io1960612-1/185926.jpg
+IO2169077-1,Nike x LEGO Collection Big Kids' Jersey T-Shirt,2026,799,0,https://cdn.rebrickable.com/media/sets/io2169077-1/185921.jpg
 IO3112010-1,Nike x LEGO Collection Big Kids' Pants - Black,2026,799,0,https://cdn.rebrickable.com/media/sets/io3112010-1/178549.jpg
 IO3116684-1,Nike x LEGO Collection Big Kids' Hoodie - Pink,2026,799,0,https://cdn.rebrickable.com/media/sets/io3116684-1/179866.jpg
 IO3126010-1,Nike x LEGO Collection Big Kids' Aero-FIT Shorts - Black/Hyper Pink,2026,799,0,https://cdn.rebrickable.com/media/sets/io3126010-1/178596.jpg
@@ -27462,7 +27472,11 @@ IQ3579400-1,Nike Mercurial Vapor Pro x LEGO (Concord Green Strike) - Kids' Shoes
 IQ3580601-1,Nike Mercurial Vapor x LEGO (Rush Red University Gold) - Kids' Shoes,2026,799,0,https://cdn.rebrickable.com/media/sets/iq3580601-1/178398.jpg
 IQ7149612-1,Nike x LEGO Collection Big Kids' Shorts - Rush Red,2026,799,0,https://cdn.rebrickable.com/media/sets/iq7149612-1/178562.jpg
 ITBH-1,Nonnie - Inside Tour 2017 Edition,2017,610,0,https://cdn.rebrickable.com/media/sets/itbh-1/16047.jpg
+IU2555001-1,Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Grade School,2026,799,0,https://cdn.rebrickable.com/media/sets/iu2555001-1/185924.jpg
+IU2556001-1,Nike S.T. Dynamite x LEGO Collection Basketball Shoes - Pre-School,2026,799,0,https://cdn.rebrickable.com/media/sets/iu2556001-1/185925.jpg
 IU3852700-1,Nike Air Max Phoenix x LEGO (University Gold Black) - Kids' Shoes,2026,799,0,https://cdn.rebrickable.com/media/sets/iu3852700-1/178436.jpg
+IU7619425-1,Nike x LEGO Collection Big Kids' Basketball Shorts,2026,799,0,https://cdn.rebrickable.com/media/sets/iu7619425-1/185916.jpg
+JA0378925-1,Nike x LEGO Collection Basketball,2026,501,0,https://cdn.rebrickable.com/media/sets/ja0378925-1/185922.jpg
 JEFFERSONMEMORIAL-1,Jefferson Memorial,2015,598,50,https://cdn.rebrickable.com/media/sets/jeffersonmemorial-1/92337.jpg
 JELLYFISH-1,Flying Jelly Sub,2018,616,38,https://cdn.rebrickable.com/media/sets/jellyfish-1/15480.jpg
 JFA110426L0223952-1,Halloween Silk Touch Throw,2026,733,0,https://cdn.rebrickable.com/media/sets/jfa110426l0223952-1/179165.jpg
@@ -27959,7 +27973,6 @@ LGLKE15Z-1,Zane Key Light,2016,503,0,https://cdn.rebrickable.com/media/sets/lglk
 LGLKE171H-1,Butterfly Girl Key Light,2023,503,0,https://cdn.rebrickable.com/media/sets/lglke171h-1/142040.jpg
 LGLKE176H-1,Pizza Costume Guy Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/lglke176h-1/114710.jpg
 LGLKE18-1,C-3PO Key Light,2017,503,0,https://cdn.rebrickable.com/media/sets/lglke18-1/114463.jpg
-LGLKE181H-1,Elf Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/lglke181h-1/165786.jpg
 LGLKE182H-1,Gingerbread Man Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/lglke182h-1/137015.jpg
 LGLKE184H-1,Doctor Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/lglke184h-1/165788.jpg
 LGLKE185H-1,Doctor Key Light,2022,503,0,https://cdn.rebrickable.com/media/sets/lglke185h-1/165790.jpg
@@ -28543,7 +28556,6 @@ POPCORN-1,Popcorn Costume Tub,2025,501,0,https://cdn.rebrickable.com/media/sets/
 PORG-1,Porg,2018,158,75,https://cdn.rebrickable.com/media/sets/porg-1/3522.jpg
 POSTER-1,City Police Mini Poster Art Set,2014,739,0,https://cdn.rebrickable.com/media/sets/poster-1/154434.jpg
 POSTER-2,Lord of the Rings Minas Tirith Poster,2026,736,0,https://cdn.rebrickable.com/media/sets/poster-2/175325.jpg
-POSTER-3,LEGO Ideas Godzilla Poster,2026,736,0,https://cdn.rebrickable.com/media/sets/poster-3/183350.jpg
 POUCH-1,2 x 2 Building Brick Accessory Zipper Pouch,2021,501,0,https://cdn.rebrickable.com/media/sets/pouch-1/93180.jpg
 POUCH-2,Minifigure Motion Accessory Zipper Pouch,2021,501,0,https://cdn.rebrickable.com/media/sets/pouch-2/93182.jpg
 POUCH-3,Minifigure Color Me Crowd Pencil Pouch,2021,739,0,https://cdn.rebrickable.com/media/sets/pouch-3/93286.jpg
